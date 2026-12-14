@@ -1,0 +1,7 @@
+<svg width="820" height="84" viewBox="0 0 820 84" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Non-public builds TableWatch AI and Avishkar plus private repo count">
+  <title>Off-GitHub Builds and Private Totals</title>
+  <rect width="820" height="84" rx="14" fill="#11151B" />
+  <rect x="1" y="1" width="818" height="82" rx="13" stroke="rgba(243,245,247,0.12)" stroke-dasharray="5 5" />
+  <text x="26" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#FFD166">NO PUBLIC REPO: TableWatch AI (YOLOv8, OpenCV, Socket.IO) · Avishkar (Team Project · Synthetic-data audit)</text>
+  <text x="26" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#8B95A5">PRIVACY GUARDRAIL: 02 PRIVATE REPOS TRACKED IN TOTALS ONLY · VIEW ALL PROJECTS AT #PROJECTS -&gt;</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg width="820" height="86" viewBox="0 0 820 86" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Public Repositories Section Header linking to live Projects filter">
+  <title>02 // All Public Repositories (9 Public · 2 Private Totals-Only)</title>
+  <rect width="820" height="86" rx="16" fill="#090B0E" />
+  <rect x="1" y="1" width="818" height="84" rx="15" stroke="rgba(243,245,247,0.12)" stroke-width="1.5" />
+  <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="1.6" fill="#B6FF3B">02 // ALL REPOSITORIES (09 PUBLIC · 02 PRIVATE)</text>
+  <text x="792" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#B6FF3B">VIEW #PROJECTS -&gt;</text>
+  <text x="28" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#F3F5F7">Click any card to open its repository directly on GitHub</text>
+</svg>

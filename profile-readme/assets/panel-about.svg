@@ -1,0 +1,44 @@
+<svg width="820" height="310" viewBox="0 0 820 310" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="About Alshadh panel linking to portfolio About section">
+  <title>01 // Operator Profile — About Alshadh</title>
+  <style>
+    .kicker { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; letter-spacing: 2px; fill: #B6FF3B; }
+    .heading { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 27px; font-weight: 700; fill: #F3F5F7; }
+    .body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 15.5px; fill: #B2BCC9; }
+    .card-title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 16.5px; font-weight: 700; fill: #F3F5F7; }
+    .card-desc { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #9AA4B2; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12.5px; fill: #8B95A5; }
+    .lime-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12.5px; fill: #B6FF3B; }
+    .blink { animation: blinkDot 2.2s ease-in-out infinite; }
+    @keyframes blinkDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @media (prefers-reduced-motion: reduce) { .blink { animation: none; } }
+  </style>
+
+  <rect width="820" height="310" rx="18" fill="#090B0E" />
+  <rect x="1" y="1" width="818" height="308" rx="17" stroke="rgba(243,245,247,0.12)" stroke-width="1.5" />
+
+  <circle cx="38" cy="39" r="4" fill="#B6FF3B" class="blink" />
+  <text x="52" y="43.5" class="kicker">01 // OPERATOR PROFILE · ABOUT</text>
+  <text x="786" y="43.5" text-anchor="end" class="lime-mono">VIEW #ABOUT -&gt;</text>
+
+  <text x="34" y="82" class="heading">CSE (IoT) Undergraduate at Jain University, Bengaluru</text>
+  <text x="34" y="110" class="body">Building full-stack web apps, ML vision pipelines, and connected telemetry systems.</text>
+
+  <rect x="34" y="136" width="238" height="96" rx="12" fill="#11151B" stroke="rgba(243,245,247,0.1)" />
+  <text x="50" y="162" class="lime-mono">01 // WEB STACK</text>
+  <text x="50" y="187" class="card-title">React · Next.js · Node</text>
+  <text x="50" y="210" class="card-desc">TypeScript, MongoDB, Prisma</text>
+
+  <rect x="291" y="136" width="238" height="96" rx="12" fill="#11151B" stroke="rgba(243,245,247,0.1)" />
+  <text x="307" y="162" class="lime-mono">02 // AI + ML</text>
+  <text x="307" y="187" class="card-title">PyTorch · scikit-learn</text>
+  <text x="307" y="210" class="card-desc">FastAPI, YOLOv8, NetworkX</text>
+
+  <rect x="548" y="136" width="238" height="96" rx="12" fill="#11151B" stroke="rgba(243,245,247,0.1)" />
+  <text x="564" y="162" class="lime-mono">03 // CSE-IOT</text>
+  <text x="564" y="187" class="card-title">Telemetry &amp; Graphs</text>
+  <text x="564" y="210" class="card-desc">Socket.IO, Prim/Kruskal MST</text>
+
+  <rect x="34" y="248" width="752" height="40" rx="10" fill="#11151B" stroke="rgba(182,255,59,0.22)" />
+  <text x="50" y="272.5" class="mono">SPOKEN LANGUAGES (SPEAK · WRITE · READ):</text>
+  <text x="770" y="272.5" text-anchor="end" class="lime-mono">English · Malayalam · Tamil · Hindi</text>
+</svg>

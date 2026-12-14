@@ -1,0 +1,64 @@
+<svg width="820" height="334" viewBox="0 0 820 334" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Skills panel listing measured languages and grouped Web, AI/ML, and IoT tools">
+  <title>03 // Technical Capabilities (No Percentage Bars)</title>
+  <style>
+    .kicker { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; letter-spacing: 2px; fill: #B6FF3B; }
+    .heading { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 27px; font-weight: 700; fill: #F3F5F7; }
+    .col-title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #F3F5F7; }
+    .chip-text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12.5px; fill: #E2E8F0; }
+    .tool-line { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; fill: #A9B3C1; }
+    .lime-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12.5px; fill: #B6FF3B; }
+  </style>
+
+  <rect width="820" height="334" rx="18" fill="#090B0E" />
+  <rect x="1" y="1" width="818" height="332" rx="17" stroke="rgba(243,245,247,0.12)" stroke-width="1.5" />
+
+  <text x="34" y="42" class="kicker">03 // SKILLS &amp; MEASURED LANGUAGES</text>
+  <text x="786" y="42" text-anchor="end" class="lime-mono">VIEW #SKILLS -&gt;</text>
+  <text x="34" y="76" class="heading">Code-Verified Stack Grouped by Domain</text>
+
+  
+        <rect x="34" y="96" width="116" height="34" rx="10" fill="#11151B" stroke="rgba(243,245,247,0.14)" />
+        <circle cx="50" cy="113" r="4.5" fill="#3572A5" />
+        <text x="62" y="117.5" class="chip-text">Python 51%</text>
+      
+        <rect x="160" y="96" width="165.2" height="34" rx="10" fill="#11151B" stroke="rgba(243,245,247,0.14)" />
+        <circle cx="176" cy="113" r="4.5" fill="#f1e05a" />
+        <text x="188" y="117.5" class="chip-text">JavaScript 26.3%</text>
+      
+        <rect x="335.2" y="96" width="165.2" height="34" rx="10" fill="#11151B" stroke="rgba(243,245,247,0.14)" />
+        <circle cx="351.2" cy="113" r="4.5" fill="#3178c6" />
+        <text x="363.2" y="117.5" class="chip-text">TypeScript 12.3%</text>
+      
+        <rect x="510.4" y="96" width="107.8" height="34" rx="10" fill="#11151B" stroke="rgba(243,245,247,0.14)" />
+        <circle cx="526.4" cy="113" r="4.5" fill="#e34c26" />
+        <text x="538.4" y="117.5" class="chip-text">HTML 5.8%</text>
+      
+        <rect x="628.1999999999999" y="96" width="99.6" height="34" rx="10" fill="#11151B" stroke="rgba(243,245,247,0.14)" />
+        <circle cx="644.1999999999999" cy="113" r="4.5" fill="#663399" />
+        <text x="656.1999999999999" y="117.5" class="chip-text">CSS 3.9%</text>
+      
+
+  <rect x="34" y="148" width="238" height="156" rx="14" fill="#11151B" stroke="rgba(243,245,247,0.1)" />
+  <text x="52" y="174" class="lime-mono">DOMAIN 01 // WEB</text>
+  <text x="52" y="200" class="col-title">Web Engineering</text>
+  <text x="52" y="226" class="tool-line">React · Next.js · Vite · Stripe</text>
+  <text x="52" y="248" class="tool-line">TypeScript · Tailwind · Motion</text>
+  <text x="52" y="270" class="tool-line">Node · Express · MongoDB</text>
+  <text x="52" y="292" class="tool-line">Prisma · Supabase · Electron</text>
+
+  <rect x="291" y="148" width="238" height="156" rx="14" fill="#11151B" stroke="rgba(243,245,247,0.1)" />
+  <text x="309" y="174" class="lime-mono">DOMAIN 02 // AI + ML</text>
+  <text x="309" y="200" class="col-title">AI / ML &amp; Graphs</text>
+  <text x="309" y="226" class="tool-line">PyTorch · FastAPI · Flask</text>
+  <text x="309" y="248" class="tool-line">YOLOv8 · OpenCV · Streamlit</text>
+  <text x="309" y="270" class="tool-line">scikit-learn · LightGBM · pandas</text>
+  <text x="309" y="292" class="tool-line">NetworkX · Prim &amp; Kruskal MST</text>
+
+  <rect x="548" y="148" width="238" height="156" rx="14" fill="#11151B" stroke="rgba(243,245,247,0.1)" />
+  <text x="566" y="174" class="lime-mono">DOMAIN 03 // IOT</text>
+  <text x="566" y="200" class="col-title">IoT &amp; Systems</text>
+  <text x="566" y="226" class="tool-line">CSE-IoT Sensor Telemetry</text>
+  <text x="566" y="248" class="tool-line">Socket.IO Real-Time Bus</text>
+  <text x="566" y="270" class="tool-line">Emergency Network Routing</text>
+  <text x="566" y="292" class="tool-line">Docker · GitHub Actions · Vercel</text>
+</svg>

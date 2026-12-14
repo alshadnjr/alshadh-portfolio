@@ -1,0 +1,101 @@
+<svg width="820" height="310" viewBox="0 0 820 310" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Alshadh - CSE (IoT) Developer Portfolio Hero">
+  <title>Alshadh — CSE (IoT) · Full-Stack, AI/ML and IoT</title>
+  <style>
+    .bg-grid { stroke: rgba(243, 245, 247, 0.055); stroke-width: 1; }
+    .trace-base { stroke: rgba(182, 255, 59, 0.24); stroke-width: 1.8; fill: none; }
+    .pulse-a {
+      stroke: #B6FF3B;
+      stroke-width: 2.6;
+      stroke-linecap: round;
+      fill: none;
+      stroke-dasharray: 56 290;
+      animation: traceFlow 3.8s linear infinite;
+    }
+    .pulse-b {
+      stroke: #B6FF3B;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      fill: none;
+      stroke-dasharray: 40 310;
+      animation: traceFlow 5.2s linear infinite reverse;
+    }
+    .ring-pulse {
+      stroke: #B6FF3B;
+      stroke-width: 1.4;
+      fill: none;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: ping 2.6s ease-out infinite;
+    }
+    .hero-name { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 74px; font-weight: 800; letter-spacing: -2.4px; fill: #F3F5F7; }
+    .hero-role { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 500; fill: #B8C2CF; }
+    .kicker { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; letter-spacing: 2px; fill: #B6FF3B; }
+    .meta { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12.5px; letter-spacing: 1.1px; fill: #8B95A5; }
+    .meta-val { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; font-weight: 700; fill: #F3F5F7; }
+    .meta-lime { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; font-weight: 700; fill: #B6FF3B; }
+    @keyframes traceFlow {
+      from { stroke-dashoffset: 346; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes ping {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(2.3); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-a, .pulse-b, .ring-pulse { animation: none; }
+      .pulse-a, .pulse-b { stroke-dasharray: none; opacity: 0.55; }
+    }
+  </style>
+
+  <defs>
+    <radialGradient id="heroGlow" cx="80%" cy="32%" r="58%">
+      <stop offset="0%" stop-color="#B6FF3B" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#090B0E" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="820" height="310" rx="18" fill="#090B0E" />
+  <rect x="1" y="1" width="818" height="308" rx="17" stroke="rgba(243,245,247,0.12)" stroke-width="1.5" />
+  <rect width="820" height="310" rx="18" fill="url(#heroGlow)" />
+
+  <line x1="0" y1="68" x2="820" y2="68" class="bg-grid" />
+  <line x1="0" y1="150" x2="820" y2="150" class="bg-grid" />
+  <line x1="0" y1="242" x2="820" y2="242" class="bg-grid" />
+  <line x1="450" y1="0" x2="450" y2="242" class="bg-grid" />
+  <line x1="635" y1="0" x2="635" y2="242" class="bg-grid" />
+
+  <path d="M450 86 L540 86 L578 124 L694 124 L732 86 L792 86" class="trace-base" />
+  <path d="M450 86 L540 86 L578 124 L694 124 L732 86 L792 86" class="pulse-a" />
+  <path d="M482 192 L584 192 L620 156 L724 156 L760 192 L796 192" class="trace-base" />
+  <path d="M482 192 L584 192 L620 156 L724 156 L760 192 L796 192" class="pulse-b" />
+  <path d="M620 156 L620 46 L776 46" class="trace-base" />
+  <path d="M620 156 L620 46 L776 46" class="pulse-a" />
+  <path d="M578 124 L578 214 L680 214" class="trace-base" />
+
+  <circle cx="578" cy="124" r="5" fill="#B6FF3B" />
+  <circle cx="578" cy="124" r="6.5" class="ring-pulse" />
+  <circle cx="620" cy="156" r="5" fill="#B6FF3B" />
+  <circle cx="620" cy="156" r="6.5" class="ring-pulse" />
+  <circle cx="694" cy="124" r="4" fill="#B6FF3B" />
+  <circle cx="776" cy="46" r="4" fill="#B6FF3B" />
+  <circle cx="792" cy="86" r="4" fill="#B6FF3B" />
+
+  <rect x="34" y="34" width="336" height="28" rx="14" fill="rgba(182,255,59,0.08)" stroke="rgba(182,255,59,0.34)" />
+  <circle cx="51" cy="48" r="4.5" fill="#B6FF3B" />
+  <text x="65" y="52.5" class="kicker">CSE-IOT · FULL-STACK &amp; AI/ML</text>
+
+  <text x="34" y="142" class="hero-name">Alshadh<tspan fill="#B6FF3B">.</tspan></text>
+  <text x="36" y="180" class="hero-role">CSE (IoT) Student at Jain University, Bengaluru</text>
+  <text x="36" y="206" class="hero-role" fill="#8B95A5">Building practical Web, ML &amp; IoT systems in dark interfaces</text>
+
+  <text x="36" y="281" class="meta">PUBLIC REPOS</text>
+  <text x="148" y="281" class="meta-lime">09</text>
+
+  <text x="206" y="281" class="meta">PRIVATE</text>
+  <text x="275" y="281" class="meta-val">02 (TOTALS ONLY)</text>
+
+  <text x="444" y="281" class="meta">1Y CONTRIBUTIONS</text>
+  <text x="588" y="281" class="meta-lime">45</text>
+
+  <text x="786" y="281" text-anchor="end" class="kicker">OPEN LIVE SITE -&gt;</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg width="820" height="176" viewBox="0 0 820 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="careeros-ai GitHub repository card">
+  <title>careeros-ai — CareerOS AI - Internship hunting platform</title>
+  <rect width="820" height="176" rx="16" fill="#11151B" />
+  <rect x="1" y="1" width="818" height="174" rx="15" stroke="#B6FF3B" stroke-width="1.5" stroke-opacity="0.65" />
+
+  <text x="24" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.2" fill="#B6FF3B">FEATURED // PUBLIC REPO · 2 MINE / 7</text>
+  <text x="796" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#B6FF3B">OPEN REPO -&gt;</text>
+
+  <text x="24" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#F3F5F7">careeros-ai</text>
+  <text x="24" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#A9B3C1">CareerOS AI - Internship hunting platform</text>
+  <rect x="24" y="134" width="104" height="24" rx="12" fill="rgba(243,245,247,0.05)" stroke="rgba(243,245,247,0.12)" /><circle cx="36" cy="146" r="3.5" fill="#3178c6" /><text x="45" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#DCE3EC">TypeScript</text><rect x="135" y="134" width="66" height="24" rx="12" fill="rgba(243,245,247,0.05)" stroke="rgba(243,245,247,0.12)" /><circle cx="147" cy="146" r="3.5" fill="#663399" /><text x="156" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#DCE3EC">CSS</text><rect x="208" y="134" width="104" height="24" rx="12" fill="rgba(243,245,247,0.05)" stroke="rgba(243,245,247,0.12)" /><circle cx="220" cy="146" r="3.5" fill="#f1e05a" /><text x="229" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#DCE3EC">JavaScript</text>
+</svg>

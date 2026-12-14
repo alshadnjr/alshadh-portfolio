@@ -1,0 +1,12 @@
+<svg width="402" height="168" viewBox="0 0 402 168" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="skinguard-ai GitHub repository card">
+  <title>skinguard-ai — Full-stack wound-healing monitor and skin-lesion screening prototype (React, Express, FastAPI, PyTorch).</title>
+  <rect width="402" height="168" rx="16" fill="#11151B" />
+  <rect x="1" y="1" width="400" height="166" rx="15" stroke="rgba(243,245,247,0.13)" stroke-width="1.5" stroke-opacity="1" />
+
+  <text x="24" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.2" fill="#B6FF3B">PUBLIC REPO · 2 COMMITS</text>
+  <text x="378" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#B6FF3B">OPEN REPO -&gt;</text>
+
+  <text x="24" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#F3F5F7">skinguard-ai</text>
+  <text x="24" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#A9B3C1">Full-stack wound-healing monitor and</text><text x="24" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#A9B3C1">skin-lesion...</text>
+  <rect x="24" y="126" width="104" height="24" rx="12" fill="rgba(243,245,247,0.05)" stroke="rgba(243,245,247,0.12)" /><circle cx="36" cy="138" r="3.5" fill="#f1e05a" /><text x="45" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#DCE3EC">JavaScript</text><rect x="135" y="126" width="72.8" height="24" rx="12" fill="rgba(243,245,247,0.05)" stroke="rgba(243,245,247,0.12)" /><circle cx="147" cy="138" r="3.5" fill="#3572A5" /><text x="156" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#DCE3EC">Python</text><rect x="214.8" y="126" width="66" height="24" rx="12" fill="rgba(243,245,247,0.05)" stroke="rgba(243,245,247,0.12)" /><circle cx="226.8" cy="138" r="3.5" fill="#663399" /><text x="235.8" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#DCE3EC">CSS</text>
+</svg>
