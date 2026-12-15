@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:21:00.652Z",
+  "generatedAt": "2026-12-15T21:43:28.497Z",
   "profile": {
     "login": "alshadnjr",
     "name": "Alshadh",
@@ -7,16 +7,16 @@
     "url": "https://github.com/alshadnjr"
   },
   "totals": {
-    "publicRepos": 9,
-    "privateRepos": 2,
-    "totalContributions": 45,
-    "commitContributions": 33,
-    "pullRequestContributions": 1,
+    "publicRepos": 11,
+    "privateRepos": 0,
+    "totalContributions": 80,
+    "commitContributions": 62,
+    "pullRequestContributions": 4,
     "repositoryContributions": 11,
     "restrictedContributionsCount": 0
   },
   "contributionCalendar": {
-    "totalContributions": 45,
+    "totalContributions": 80,
     "weeks": [
       [
         {
@@ -977,7 +977,7 @@
         {
           "date": "2026-06-13",
           "count": 1,
-          "level": "SECOND_QUARTILE"
+          "level": "FIRST_QUARTILE"
         }
       ],
       [
@@ -1137,17 +1137,17 @@
         {
           "date": "2026-07-13",
           "count": 2,
-          "level": "FOURTH_QUARTILE"
+          "level": "FIRST_QUARTILE"
         },
         {
           "date": "2026-07-14",
           "count": 2,
-          "level": "FOURTH_QUARTILE"
+          "level": "FIRST_QUARTILE"
         },
         {
           "date": "2026-07-15",
-          "count": 2,
-          "level": "FOURTH_QUARTILE"
+          "count": 0,
+          "level": "NONE"
         },
         {
           "date": "2026-07-16",
@@ -1258,7 +1258,7 @@
         {
           "date": "2026-08-05",
           "count": 1,
-          "level": "SECOND_QUARTILE"
+          "level": "FIRST_QUARTILE"
         },
         {
           "date": "2026-08-06",
@@ -1871,13 +1871,13 @@
       [
         {
           "date": "2026-11-29",
-          "count": 6,
-          "level": "FOURTH_QUARTILE"
+          "count": 4,
+          "level": "SECOND_QUARTILE"
         },
         {
           "date": "2026-11-30",
           "count": 2,
-          "level": "FOURTH_QUARTILE"
+          "level": "FIRST_QUARTILE"
         },
         {
           "date": "2026-12-01",
@@ -1924,7 +1924,7 @@
         {
           "date": "2026-12-09",
           "count": 1,
-          "level": "SECOND_QUARTILE"
+          "level": "FIRST_QUARTILE"
         },
         {
           "date": "2026-12-10",
@@ -1950,12 +1950,12 @@
         },
         {
           "date": "2026-12-14",
-          "count": 0,
-          "level": "NONE"
+          "count": 3,
+          "level": "SECOND_QUARTILE"
         },
         {
           "date": "2026-12-15",
-          "count": 2,
+          "count": 38,
           "level": "FOURTH_QUARTILE"
         }
       ]
@@ -1966,31 +1966,31 @@
       "name": "Python",
       "color": "#3572A5",
       "bytes": 1319578,
-      "percentage": 51
+      "percentage": 42.2
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 682375,
-      "percentage": 26.3
+      "bytes": 792225,
+      "percentage": 25.4
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 319486,
-      "percentage": 12.3
+      "bytes": 716174,
+      "percentage": 22.9
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 149562,
-      "percentage": 5.8
+      "bytes": 151377,
+      "percentage": 4.8
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 101333,
-      "percentage": 3.9
+      "bytes": 127163,
+      "percentage": 4.1
     },
     {
       "name": "Shell",
@@ -2002,7 +2002,7 @@
       "name": "Jupyter Notebook",
       "color": "#DA5B0B",
       "bytes": 4349,
-      "percentage": 0.2
+      "percentage": 0.1
     },
     {
       "name": "Batchfile",
@@ -2057,13 +2057,68 @@
   ],
   "publicRepos": [
     {
+      "name": "replaylab-ai",
+      "description": "Turn a failed agent run into a CI test. Local-first time-travel debugger, OpenAI-compatible proxy, and regression suite for AI agents.",
+      "url": "https://github.com/alshadnjr/replaylab-ai",
+      "homepageUrl": null,
+      "createdAt": "2026-12-14T22:02:33Z",
+      "updatedAt": "2026-12-15T15:52:50Z",
+      "pushedAt": "2026-12-15T20:41:41Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 396688
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 2933
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 1022
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 896
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "debugging",
+        "llm",
+        "observability",
+        "openai",
+        "testing",
+        "typescript"
+      ],
+      "defaultBranch": "main",
+      "myCommits": 29,
+      "totalBranchCommits": 29,
+      "confirmedTools": [
+        "Express",
+        "Zod"
+      ],
+      "manifestsRead": [
+        "package.json",
+        "server/package.json"
+      ]
+    },
+    {
       "name": "alshadnjr",
       "description": "GitHub profile README",
       "url": "https://github.com/alshadnjr/alshadnjr",
       "homepageUrl": null,
       "createdAt": "2026-12-14T20:00:09Z",
       "updatedAt": "2026-12-14T20:00:12Z",
-      "pushedAt": "2026-12-14T20:00:15Z",
+      "pushedAt": "2026-12-14T21:24:24Z",
       "isFork": false,
       "stars": 0,
       "forks": 0,
@@ -2071,10 +2126,52 @@
       "languages": [],
       "topics": [],
       "defaultBranch": "main",
-      "myCommits": 1,
-      "totalBranchCommits": 1,
+      "myCommits": 2,
+      "totalBranchCommits": 2,
       "confirmedTools": [],
       "manifestsRead": []
+    },
+    {
+      "name": "alshadh-portfolio",
+      "description": "Alshadh developer portfolio (Obsidian Telemetry, React, Vite, Framer Motion)",
+      "url": "https://github.com/alshadnjr/alshadh-portfolio",
+      "homepageUrl": null,
+      "createdAt": "2026-12-14T21:23:17Z",
+      "updatedAt": "2026-12-14T21:23:27Z",
+      "pushedAt": "2026-12-14T21:24:19Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 108828
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 22897
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 919
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 2,
+      "totalBranchCommits": 2,
+      "confirmedTools": [
+        "Framer Motion",
+        "React",
+        "Vite"
+      ],
+      "manifestsRead": [
+        "package.json"
+      ]
     },
     {
       "name": "skinguard-ai",
