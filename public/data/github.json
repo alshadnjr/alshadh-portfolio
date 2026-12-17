@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:29:40.165Z",
+  "generatedAt": "2026-12-17T08:29:20.337Z",
   "profile": {
     "login": "alshadnjr",
     "name": "Alshadh",
@@ -7,16 +7,16 @@
     "url": "https://github.com/alshadnjr"
   },
   "totals": {
-    "publicRepos": 11,
+    "publicRepos": 12,
     "privateRepos": 0,
-    "totalContributions": 81,
-    "commitContributions": 63,
-    "pullRequestContributions": 4,
-    "repositoryContributions": 11,
+    "totalContributions": 120,
+    "commitContributions": 86,
+    "pullRequestContributions": 6,
+    "repositoryContributions": 12,
     "restrictedContributionsCount": 0
   },
   "contributionCalendar": {
-    "totalContributions": 81,
+    "totalContributions": 120,
     "weeks": [
       [
         {
@@ -1960,8 +1960,13 @@
         },
         {
           "date": "2026-12-16",
-          "count": 1,
-          "level": "FIRST_QUARTILE"
+          "count": 40,
+          "level": "FOURTH_QUARTILE"
+        },
+        {
+          "date": "2026-12-17",
+          "count": 0,
+          "level": "NONE"
         }
       ]
     ]
@@ -1971,31 +1976,31 @@
       "name": "Python",
       "color": "#3572A5",
       "bytes": 1319578,
-      "percentage": 42.2
+      "percentage": 40.5
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 792225,
-      "percentage": 25.4
+      "bytes": 914775,
+      "percentage": 28.1
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
       "bytes": 716174,
-      "percentage": 22.9
+      "percentage": 22
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 151377,
-      "percentage": 4.8
+      "bytes": 151685,
+      "percentage": 4.7
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 127163,
-      "percentage": 4.1
+      "bytes": 138169,
+      "percentage": 4.2
     },
     {
       "name": "Shell",
@@ -2062,13 +2067,53 @@
   ],
   "publicRepos": [
     {
+      "name": "pii-shield",
+      "description": "Privacy proxy that detects and masks personal data before prompts reach AI models",
+      "url": "https://github.com/alshadnjr/pii-shield",
+      "homepageUrl": null,
+      "createdAt": "2026-12-16T15:30:57Z",
+      "updatedAt": "2026-12-16T15:31:08Z",
+      "pushedAt": "2026-12-16T17:10:39Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 122550
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 11006
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 308
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 23,
+      "totalBranchCommits": 23,
+      "confirmedTools": [
+        "Express"
+      ],
+      "manifestsRead": [
+        "package.json"
+      ]
+    },
+    {
       "name": "alshadh-portfolio",
       "description": "Alshadh developer portfolio (Obsidian Telemetry, React, Vite, Framer Motion)",
       "url": "https://github.com/alshadnjr/alshadh-portfolio",
       "homepageUrl": null,
       "createdAt": "2026-12-14T21:23:17Z",
       "updatedAt": "2026-12-14T21:23:27Z",
-      "pushedAt": "2026-12-15T21:43:29Z",
+      "pushedAt": "2026-12-16T13:29:41Z",
       "isFork": false,
       "stars": 0,
       "forks": 0,
@@ -2093,7 +2138,7 @@
       "topics": [],
       "defaultBranch": "main",
       "myCommits": 2,
-      "totalBranchCommits": 3,
+      "totalBranchCommits": 4,
       "confirmedTools": [
         "Framer Motion",
         "React",
