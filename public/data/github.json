@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:29:20.337Z",
+  "generatedAt": "2026-12-18T08:19:17.039Z",
   "profile": {
     "login": "alshadnjr",
     "name": "Alshadh",
@@ -1967,6 +1967,11 @@
           "date": "2026-12-17",
           "count": 0,
           "level": "NONE"
+        },
+        {
+          "date": "2026-12-18",
+          "count": 0,
+          "level": "NONE"
         }
       ]
     ]
@@ -2067,6 +2072,48 @@
   ],
   "publicRepos": [
     {
+      "name": "alshadh-portfolio",
+      "description": "Alshadh developer portfolio (Obsidian Telemetry, React, Vite, Framer Motion)",
+      "url": "https://github.com/alshadnjr/alshadh-portfolio",
+      "homepageUrl": null,
+      "createdAt": "2026-12-14T21:23:17Z",
+      "updatedAt": "2026-12-14T21:23:27Z",
+      "pushedAt": "2026-12-17T08:29:21Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 108828
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 22897
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 919
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 2,
+      "totalBranchCommits": 5,
+      "confirmedTools": [
+        "Framer Motion",
+        "React",
+        "Vite"
+      ],
+      "manifestsRead": [
+        "package.json"
+      ]
+    },
+    {
       "name": "pii-shield",
       "description": "Privacy proxy that detects and masks personal data before prompts reach AI models",
       "url": "https://github.com/alshadnjr/pii-shield",
@@ -2101,48 +2148,6 @@
       "totalBranchCommits": 23,
       "confirmedTools": [
         "Express"
-      ],
-      "manifestsRead": [
-        "package.json"
-      ]
-    },
-    {
-      "name": "alshadh-portfolio",
-      "description": "Alshadh developer portfolio (Obsidian Telemetry, React, Vite, Framer Motion)",
-      "url": "https://github.com/alshadnjr/alshadh-portfolio",
-      "homepageUrl": null,
-      "createdAt": "2026-12-14T21:23:17Z",
-      "updatedAt": "2026-12-14T21:23:27Z",
-      "pushedAt": "2026-12-16T13:29:41Z",
-      "isFork": false,
-      "stars": 0,
-      "forks": 0,
-      "primaryLanguage": "JavaScript",
-      "languages": [
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 108828
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 22897
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 919
-        }
-      ],
-      "topics": [],
-      "defaultBranch": "main",
-      "myCommits": 2,
-      "totalBranchCommits": 4,
-      "confirmedTools": [
-        "Framer Motion",
-        "React",
-        "Vite"
       ],
       "manifestsRead": [
         "package.json"
