@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:57:45.124Z",
+  "generatedAt": "2026-12-22T08:57:02.310Z",
   "profile": {
     "login": "alshadnjr",
     "name": "Alshadh",
@@ -7,16 +7,16 @@
     "url": "https://github.com/alshadnjr"
   },
   "totals": {
-    "publicRepos": 12,
+    "publicRepos": 14,
     "privateRepos": 0,
-    "totalContributions": 196,
-    "commitContributions": 162,
-    "pullRequestContributions": 6,
-    "repositoryContributions": 12,
+    "totalContributions": 223,
+    "commitContributions": 184,
+    "pullRequestContributions": 9,
+    "repositoryContributions": 14,
     "restrictedContributionsCount": 0
   },
   "contributionCalendar": {
-    "totalContributions": 196,
+    "totalContributions": 223,
     "weeks": [
       [
         {
@@ -1834,7 +1834,7 @@
       [
         {
           "date": "2026-11-29",
-          "count": 4,
+          "count": 6,
           "level": "FIRST_QUARTILE"
         },
         {
@@ -1952,6 +1952,11 @@
           "date": "2026-12-21",
           "count": 0,
           "level": "NONE"
+        },
+        {
+          "date": "2026-12-22",
+          "count": 25,
+          "level": "THIRD_QUARTILE"
         }
       ]
     ]
@@ -1960,38 +1965,38 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 1319578,
-      "percentage": 40.5
+      "bytes": 1439895,
+      "percentage": 40.2
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 914775,
-      "percentage": 28.1
+      "bytes": 932223,
+      "percentage": 26
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 716174,
-      "percentage": 22
+      "bytes": 888668,
+      "percentage": 24.8
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 151685,
-      "percentage": 4.7
+      "bytes": 152852,
+      "percentage": 4.3
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 138169,
+      "bytes": 151110,
       "percentage": 4.2
     },
     {
       "name": "Shell",
       "color": "#89e051",
       "bytes": 8196,
-      "percentage": 0.3
+      "percentage": 0.2
     },
     {
       "name": "Jupyter Notebook",
@@ -2006,16 +2011,16 @@
       "percentage": 0.1
     },
     {
+      "name": "Dockerfile",
+      "color": "#384d54",
+      "bytes": 1980,
+      "percentage": 0.1
+    },
+    {
       "name": "Makefile",
       "color": "#427819",
       "bytes": 1801,
       "percentage": 0.1
-    },
-    {
-      "name": "Dockerfile",
-      "color": "#384d54",
-      "bytes": 1032,
-      "percentage": 0
     }
   ],
   "confirmedRepoTools": [
@@ -2052,13 +2057,103 @@
   ],
   "publicRepos": [
     {
+      "name": "safar-mvp",
+      "description": "SAFAR: AI tourism trip-planner (Smart India Hackathon 2026 MVP)",
+      "url": "https://github.com/alshadnjr/safar-mvp",
+      "homepageUrl": null,
+      "createdAt": "2026-11-29T16:50:35Z",
+      "updatedAt": "2026-12-22T08:08:08Z",
+      "pushedAt": "2026-12-22T08:04:54Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 17448
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 2332
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 286
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 12,
+      "totalBranchCommits": 12,
+      "confirmedTools": [
+        "React",
+        "Vite",
+        "Express",
+        "Mongoose"
+      ],
+      "manifestsRead": [
+        "client/package.json",
+        "server/package.json"
+      ]
+    },
+    {
+      "name": "tidelint",
+      "description": "Self-hosted data toolbox for cleaning, deduplicating, validating, converting, and masking CSV, Excel, and JSON files.",
+      "url": "https://github.com/alshadnjr/tidelint",
+      "homepageUrl": null,
+      "createdAt": "2026-12-22T05:16:20Z",
+      "updatedAt": "2026-12-22T07:21:34Z",
+      "pushedAt": "2026-12-22T06:21:30Z",
+      "isFork": false,
+      "stars": 1,
+      "forks": 0,
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 172494
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 120317
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 10609
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "bytes": 948
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 881
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 10,
+      "totalBranchCommits": 10,
+      "confirmedTools": [],
+      "manifestsRead": []
+    },
+    {
       "name": "alshadh-portfolio",
       "description": "Alshadh developer portfolio (Obsidian Telemetry, React, Vite, Framer Motion)",
       "url": "https://github.com/alshadnjr/alshadh-portfolio",
       "homepageUrl": null,
       "createdAt": "2026-12-14T21:23:17Z",
       "updatedAt": "2026-12-14T21:23:27Z",
-      "pushedAt": "2026-12-20T08:13:48Z",
+      "pushedAt": "2026-12-21T08:57:46Z",
       "isFork": false,
       "stars": 0,
       "forks": 0,
@@ -2083,7 +2178,7 @@
       "topics": [],
       "defaultBranch": "main",
       "myCommits": 2,
-      "totalBranchCommits": 8,
+      "totalBranchCommits": 9,
       "confirmedTools": [
         "Framer Motion",
         "React",
@@ -2099,10 +2194,10 @@
       "url": "https://github.com/alshadnjr/pii-shield",
       "homepageUrl": null,
       "createdAt": "2026-12-16T15:30:57Z",
-      "updatedAt": "2026-12-16T15:31:08Z",
+      "updatedAt": "2026-12-22T06:20:00Z",
       "pushedAt": "2026-12-16T17:10:39Z",
       "isFork": false,
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "primaryLanguage": "JavaScript",
       "languages": [
@@ -2194,7 +2289,7 @@
       "url": "https://github.com/alshadnjr/alshadnjr",
       "homepageUrl": null,
       "createdAt": "2026-12-14T20:00:09Z",
-      "updatedAt": "2026-12-14T20:00:12Z",
+      "updatedAt": "2026-12-22T06:19:10Z",
       "pushedAt": "2026-12-14T21:24:24Z",
       "isFork": false,
       "stars": 0,
