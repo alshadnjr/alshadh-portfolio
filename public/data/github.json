@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:50:08.491Z",
+  "generatedAt": "2026-12-24T08:54:00.748Z",
   "profile": {
     "login": "alshadnjr",
     "name": "Alshadh",
@@ -1962,6 +1962,11 @@
           "date": "2026-12-23",
           "count": 0,
           "level": "NONE"
+        },
+        {
+          "date": "2026-12-24",
+          "count": 0,
+          "level": "NONE"
         }
       ]
     ]
@@ -2062,6 +2067,48 @@
   ],
   "publicRepos": [
     {
+      "name": "alshadh-portfolio",
+      "description": "Alshadh developer portfolio (Obsidian Telemetry, React, Vite, Framer Motion)",
+      "url": "https://github.com/alshadnjr/alshadh-portfolio",
+      "homepageUrl": null,
+      "createdAt": "2026-12-14T21:23:17Z",
+      "updatedAt": "2026-12-14T21:23:27Z",
+      "pushedAt": "2026-12-23T08:50:09Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 108828
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 22897
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 919
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 2,
+      "totalBranchCommits": 11,
+      "confirmedTools": [
+        "Framer Motion",
+        "React",
+        "Vite"
+      ],
+      "manifestsRead": [
+        "package.json"
+      ]
+    },
+    {
       "name": "safar-mvp",
       "description": "SAFAR: AI tourism trip-planner (Smart India Hackathon 2026 MVP)",
       "url": "https://github.com/alshadnjr/safar-mvp",
@@ -2103,48 +2150,6 @@
       "manifestsRead": [
         "client/package.json",
         "server/package.json"
-      ]
-    },
-    {
-      "name": "alshadh-portfolio",
-      "description": "Alshadh developer portfolio (Obsidian Telemetry, React, Vite, Framer Motion)",
-      "url": "https://github.com/alshadnjr/alshadh-portfolio",
-      "homepageUrl": null,
-      "createdAt": "2026-12-14T21:23:17Z",
-      "updatedAt": "2026-12-14T21:23:27Z",
-      "pushedAt": "2026-12-22T08:57:03Z",
-      "isFork": false,
-      "stars": 0,
-      "forks": 0,
-      "primaryLanguage": "JavaScript",
-      "languages": [
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 108828
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 22897
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 919
-        }
-      ],
-      "topics": [],
-      "defaultBranch": "main",
-      "myCommits": 2,
-      "totalBranchCommits": 10,
-      "confirmedTools": [
-        "Framer Motion",
-        "React",
-        "Vite"
-      ],
-      "manifestsRead": [
-        "package.json"
       ]
     },
     {
