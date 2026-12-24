@@ -17,25 +17,25 @@
   <text x="34" y="76" class="heading">Code-Verified Stack Grouped by Domain</text>
 
   
-        <rect x="34" y="96" width="116" height="34" rx="10" fill="#11151B" stroke="rgba(243,245,247,0.14)" />
+        <rect x="34" y="96" width="132.39999999999998" height="34" rx="10" fill="#11151B" stroke="rgba(243,245,247,0.14)" />
         <circle cx="50" cy="113" r="4.5" fill="#3572A5" />
-        <text x="62" y="117.5" class="chip-text">Python 51%</text>
+        <text x="62" y="117.5" class="chip-text">Python 39.7%</text>
       
-        <rect x="160" y="96" width="165.2" height="34" rx="10" fill="#11151B" stroke="rgba(243,245,247,0.14)" />
-        <circle cx="176" cy="113" r="4.5" fill="#f1e05a" />
-        <text x="188" y="117.5" class="chip-text">JavaScript 26.3%</text>
+        <rect x="176.39999999999998" y="96" width="165.2" height="34" rx="10" fill="#11151B" stroke="rgba(243,245,247,0.14)" />
+        <circle cx="192.39999999999998" cy="113" r="4.5" fill="#f1e05a" />
+        <text x="204.39999999999998" y="117.5" class="chip-text">JavaScript 26.9%</text>
       
-        <rect x="335.2" y="96" width="165.2" height="34" rx="10" fill="#11151B" stroke="rgba(243,245,247,0.14)" />
-        <circle cx="351.2" cy="113" r="4.5" fill="#3178c6" />
-        <text x="363.2" y="117.5" class="chip-text">TypeScript 12.3%</text>
+        <rect x="351.59999999999997" y="96" width="165.2" height="34" rx="10" fill="#11151B" stroke="rgba(243,245,247,0.14)" />
+        <circle cx="367.59999999999997" cy="113" r="4.5" fill="#3178c6" />
+        <text x="379.59999999999997" y="117.5" class="chip-text">TypeScript 24.5%</text>
       
-        <rect x="510.4" y="96" width="107.8" height="34" rx="10" fill="#11151B" stroke="rgba(243,245,247,0.14)" />
-        <circle cx="526.4" cy="113" r="4.5" fill="#e34c26" />
-        <text x="538.4" y="117.5" class="chip-text">HTML 5.8%</text>
+        <rect x="526.8" y="96" width="107.8" height="34" rx="10" fill="#11151B" stroke="rgba(243,245,247,0.14)" />
+        <circle cx="542.8" cy="113" r="4.5" fill="#e34c26" />
+        <text x="554.8" y="117.5" class="chip-text">HTML 4.2%</text>
       
-        <rect x="628.1999999999999" y="96" width="99.6" height="34" rx="10" fill="#11151B" stroke="rgba(243,245,247,0.14)" />
-        <circle cx="644.1999999999999" cy="113" r="4.5" fill="#663399" />
-        <text x="656.1999999999999" y="117.5" class="chip-text">CSS 3.9%</text>
+        <rect x="644.5999999999999" y="96" width="99.6" height="34" rx="10" fill="#11151B" stroke="rgba(243,245,247,0.14)" />
+        <circle cx="660.5999999999999" cy="113" r="4.5" fill="#663399" />
+        <text x="672.5999999999999" y="117.5" class="chip-text">CSS 4.2%</text>
       
 
   <rect x="34" y="148" width="238" height="156" rx="14" fill="#11151B" stroke="rgba(243,245,247,0.1)" />

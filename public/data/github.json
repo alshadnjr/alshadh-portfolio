@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:21:00.652Z",
+  "generatedAt": "2026-12-24T14:55:16.193Z",
   "profile": {
     "login": "alshadnjr",
     "name": "Alshadh",
@@ -7,54 +7,17 @@
     "url": "https://github.com/alshadnjr"
   },
   "totals": {
-    "publicRepos": 9,
-    "privateRepos": 2,
-    "totalContributions": 45,
-    "commitContributions": 33,
-    "pullRequestContributions": 1,
-    "repositoryContributions": 11,
+    "publicRepos": 14,
+    "privateRepos": 1,
+    "totalContributions": 226,
+    "commitContributions": 185,
+    "pullRequestContributions": 10,
+    "repositoryContributions": 15,
     "restrictedContributionsCount": 0
   },
   "contributionCalendar": {
-    "totalContributions": 45,
+    "totalContributions": 226,
     "weeks": [
-      [
-        {
-          "date": "2025-12-14",
-          "count": 0,
-          "level": "NONE"
-        },
-        {
-          "date": "2025-12-15",
-          "count": 0,
-          "level": "NONE"
-        },
-        {
-          "date": "2025-12-16",
-          "count": 0,
-          "level": "NONE"
-        },
-        {
-          "date": "2025-12-17",
-          "count": 0,
-          "level": "NONE"
-        },
-        {
-          "date": "2025-12-18",
-          "count": 0,
-          "level": "NONE"
-        },
-        {
-          "date": "2025-12-19",
-          "count": 0,
-          "level": "NONE"
-        },
-        {
-          "date": "2025-12-20",
-          "count": 0,
-          "level": "NONE"
-        }
-      ],
       [
         {
           "date": "2025-12-21",
@@ -977,7 +940,7 @@
         {
           "date": "2026-06-13",
           "count": 1,
-          "level": "SECOND_QUARTILE"
+          "level": "FIRST_QUARTILE"
         }
       ],
       [
@@ -1137,17 +1100,17 @@
         {
           "date": "2026-07-13",
           "count": 2,
-          "level": "FOURTH_QUARTILE"
+          "level": "FIRST_QUARTILE"
         },
         {
           "date": "2026-07-14",
           "count": 2,
-          "level": "FOURTH_QUARTILE"
+          "level": "FIRST_QUARTILE"
         },
         {
           "date": "2026-07-15",
           "count": 2,
-          "level": "FOURTH_QUARTILE"
+          "level": "FIRST_QUARTILE"
         },
         {
           "date": "2026-07-16",
@@ -1258,7 +1221,7 @@
         {
           "date": "2026-08-05",
           "count": 1,
-          "level": "SECOND_QUARTILE"
+          "level": "FIRST_QUARTILE"
         },
         {
           "date": "2026-08-06",
@@ -1502,7 +1465,7 @@
         {
           "date": "2026-09-20",
           "count": 8,
-          "level": "FOURTH_QUARTILE"
+          "level": "FIRST_QUARTILE"
         },
         {
           "date": "2026-09-21",
@@ -1872,12 +1835,12 @@
         {
           "date": "2026-11-29",
           "count": 6,
-          "level": "FOURTH_QUARTILE"
+          "level": "FIRST_QUARTILE"
         },
         {
           "date": "2026-11-30",
           "count": 2,
-          "level": "FOURTH_QUARTILE"
+          "level": "FIRST_QUARTILE"
         },
         {
           "date": "2026-12-01",
@@ -1909,7 +1872,7 @@
         {
           "date": "2026-12-06",
           "count": 18,
-          "level": "FOURTH_QUARTILE"
+          "level": "SECOND_QUARTILE"
         },
         {
           "date": "2026-12-07",
@@ -1924,7 +1887,7 @@
         {
           "date": "2026-12-09",
           "count": 1,
-          "level": "SECOND_QUARTILE"
+          "level": "FIRST_QUARTILE"
         },
         {
           "date": "2026-12-10",
@@ -1955,8 +1918,55 @@
         },
         {
           "date": "2026-12-15",
-          "count": 2,
+          "count": 41,
           "level": "FOURTH_QUARTILE"
+        },
+        {
+          "date": "2026-12-16",
+          "count": 40,
+          "level": "FOURTH_QUARTILE"
+        },
+        {
+          "date": "2026-12-17",
+          "count": 0,
+          "level": "NONE"
+        },
+        {
+          "date": "2026-12-18",
+          "count": 44,
+          "level": "FOURTH_QUARTILE"
+        },
+        {
+          "date": "2026-12-19",
+          "count": 32,
+          "level": "THIRD_QUARTILE"
+        }
+      ],
+      [
+        {
+          "date": "2026-12-20",
+          "count": 0,
+          "level": "NONE"
+        },
+        {
+          "date": "2026-12-21",
+          "count": 0,
+          "level": "NONE"
+        },
+        {
+          "date": "2026-12-22",
+          "count": 26,
+          "level": "THIRD_QUARTILE"
+        },
+        {
+          "date": "2026-12-23",
+          "count": 0,
+          "level": "NONE"
+        },
+        {
+          "date": "2026-12-24",
+          "count": 0,
+          "level": "NONE"
         }
       ]
     ]
@@ -1965,44 +1975,44 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 1319578,
-      "percentage": 51
+      "bytes": 1439895,
+      "percentage": 39.7
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 682375,
-      "percentage": 26.3
+      "bytes": 976826,
+      "percentage": 26.9
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 319486,
-      "percentage": 12.3
+      "bytes": 888668,
+      "percentage": 24.5
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 149562,
-      "percentage": 5.8
+      "bytes": 152977,
+      "percentage": 4.2
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 101333,
-      "percentage": 3.9
+      "bytes": 152851,
+      "percentage": 4.2
     },
     {
       "name": "Shell",
       "color": "#89e051",
       "bytes": 8196,
-      "percentage": 0.3
+      "percentage": 0.2
     },
     {
       "name": "Jupyter Notebook",
       "color": "#DA5B0B",
       "bytes": 4349,
-      "percentage": 0.2
+      "percentage": 0.1
     },
     {
       "name": "Batchfile",
@@ -2011,15 +2021,15 @@
       "percentage": 0.1
     },
     {
-      "name": "Makefile",
-      "color": "#427819",
-      "bytes": 1801,
+      "name": "Dockerfile",
+      "color": "#384d54",
+      "bytes": 1980,
       "percentage": 0.1
     },
     {
-      "name": "Dockerfile",
-      "color": "#384d54",
-      "bytes": 1032,
+      "name": "Makefile",
+      "color": "#427819",
+      "bytes": 1801,
       "percentage": 0
     }
   ],
@@ -2057,13 +2067,240 @@
   ],
   "publicRepos": [
     {
+      "name": "alshadh-portfolio",
+      "description": "Alshadh developer portfolio (Obsidian Telemetry, React, Vite, Framer Motion)",
+      "url": "https://github.com/alshadnjr/alshadh-portfolio",
+      "homepageUrl": null,
+      "createdAt": "2026-12-14T21:23:17Z",
+      "updatedAt": "2026-12-14T21:23:27Z",
+      "pushedAt": "2026-12-24T08:54:01Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 108828
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 22897
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 919
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 2,
+      "totalBranchCommits": 12,
+      "confirmedTools": [
+        "Framer Motion",
+        "React",
+        "Vite"
+      ],
+      "manifestsRead": [
+        "package.json"
+      ]
+    },
+    {
+      "name": "safar-mvp",
+      "description": "SAFAR: AI tourism trip-planner (Smart India Hackathon 2026 MVP)",
+      "url": "https://github.com/alshadnjr/safar-mvp",
+      "homepageUrl": null,
+      "createdAt": "2026-11-29T16:50:35Z",
+      "updatedAt": "2026-12-22T08:08:08Z",
+      "pushedAt": "2026-12-22T12:41:26Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 62051
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 4073
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 411
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 12,
+      "totalBranchCommits": 12,
+      "confirmedTools": [
+        "React",
+        "Vite",
+        "Express",
+        "Mongoose"
+      ],
+      "manifestsRead": [
+        "client/package.json",
+        "server/package.json"
+      ]
+    },
+    {
+      "name": "tidelint",
+      "description": "Self-hosted data toolbox for cleaning, deduplicating, validating, converting, and masking CSV, Excel, and JSON files.",
+      "url": "https://github.com/alshadnjr/tidelint",
+      "homepageUrl": null,
+      "createdAt": "2026-12-22T05:16:20Z",
+      "updatedAt": "2026-12-22T07:21:34Z",
+      "pushedAt": "2026-12-22T06:21:30Z",
+      "isFork": false,
+      "stars": 1,
+      "forks": 0,
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 172494
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 120317
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 10609
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "bytes": 948
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 881
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 10,
+      "totalBranchCommits": 10,
+      "confirmedTools": [],
+      "manifestsRead": []
+    },
+    {
+      "name": "pii-shield",
+      "description": "Privacy proxy that detects and masks personal data before prompts reach AI models",
+      "url": "https://github.com/alshadnjr/pii-shield",
+      "homepageUrl": null,
+      "createdAt": "2026-12-16T15:30:57Z",
+      "updatedAt": "2026-12-22T06:20:00Z",
+      "pushedAt": "2026-12-16T17:10:39Z",
+      "isFork": false,
+      "stars": 1,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 122550
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 11006
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 308
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 23,
+      "totalBranchCommits": 23,
+      "confirmedTools": [
+        "Express"
+      ],
+      "manifestsRead": [
+        "package.json"
+      ]
+    },
+    {
+      "name": "replaylab-ai",
+      "description": "Turn a failed agent run into a CI test. Local-first time-travel debugger, OpenAI-compatible proxy, and regression suite for AI agents.",
+      "url": "https://github.com/alshadnjr/replaylab-ai",
+      "homepageUrl": null,
+      "createdAt": "2026-12-14T22:02:33Z",
+      "updatedAt": "2026-12-18T10:24:20Z",
+      "pushedAt": "2026-12-15T20:41:41Z",
+      "isFork": false,
+      "stars": 1,
+      "forks": 0,
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 396688
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 2933
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 1022
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 896
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "debugging",
+        "llm",
+        "observability",
+        "openai",
+        "testing",
+        "typescript"
+      ],
+      "defaultBranch": "main",
+      "myCommits": 29,
+      "totalBranchCommits": 29,
+      "confirmedTools": [
+        "Express",
+        "Zod"
+      ],
+      "manifestsRead": [
+        "package.json",
+        "server/package.json"
+      ]
+    },
+    {
       "name": "alshadnjr",
       "description": "GitHub profile README",
       "url": "https://github.com/alshadnjr/alshadnjr",
       "homepageUrl": null,
       "createdAt": "2026-12-14T20:00:09Z",
-      "updatedAt": "2026-12-14T20:00:12Z",
-      "pushedAt": "2026-12-14T20:00:15Z",
+      "updatedAt": "2026-12-22T06:19:10Z",
+      "pushedAt": "2026-12-14T21:24:24Z",
       "isFork": false,
       "stars": 0,
       "forks": 0,
@@ -2071,8 +2308,8 @@
       "languages": [],
       "topics": [],
       "defaultBranch": "main",
-      "myCommits": 1,
-      "totalBranchCommits": 1,
+      "myCommits": 2,
+      "totalBranchCommits": 2,
       "confirmedTools": [],
       "manifestsRead": []
     },

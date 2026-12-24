@@ -25,6 +25,8 @@ const ALL_REPOS_URL = 'https://github.com/alshadnjr?tab=repositories';
 const FONT_DISPLAY = `-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif`;
 const FONT_MONO = `ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace`;
 
+const FEATURED_REPOS = ['replaylab-ai', 'pii-shield', 'tidelint'];
+
 const REPO_DISPLAY_TITLES = {
   'bipartite-resonance': 'bipartite-resonance · MelodyMap',
   'minimum-cost-emergency-network': 'minimum-cost-emergency-network · MST',
@@ -43,23 +45,30 @@ function wrapLines(text, maxChars, maxLines = 2) {
   const words = String(text || '').trim().split(/\s+/).filter(Boolean);
   const lines = [];
   let current = '';
+  let truncated = false;
 
-  for (const word of words) {
+  for (let i = 0; i < words.length; i += 1) {
+    const word = words[i];
     const candidate = current ? `${current} ${word}` : word;
     if (candidate.length <= maxChars) {
       current = candidate;
     } else {
       if (current) lines.push(current);
+      if (lines.length >= maxLines) {
+        current = '';
+        truncated = true;
+        break;
+      }
       current = word;
-      if (lines.length === maxLines - 1) break;
     }
   }
   if (current && lines.length < maxLines) {
     lines.push(current);
   }
-  if (lines.length === maxLines && words.join(' ').length > lines.join(' ').length) {
-    const last = lines[maxLines - 1];
-    lines[maxLines - 1] = last.length > maxChars - 3 ? `${last.slice(0, maxChars - 3)}...` : `${last}...`;
+  if (truncated && lines.length > 0) {
+    const last = lines[lines.length - 1];
+    lines[lines.length - 1] =
+      last.length > maxChars - 3 ? `${last.slice(0, maxChars - 3).trimEnd()}...` : `${last}...`;
   }
   return lines;
 }
@@ -80,6 +89,21 @@ function heatFill(level) {
 }
 
 function repoDescription(repo) {
+  if (repo.name === 'replaylab-ai') {
+    return 'Turn a failed agent run into a CI test. Local proxy recording LLM turns and tool calls in SQLite for replay and CI regression specs.';
+  }
+  if (repo.name === 'pii-shield') {
+    return 'Local OpenAI-compatible privacy proxy that masks personal identifiers in prompts before forwarding and restores them in responses.';
+  }
+  if (repo.name === 'tidelint') {
+    return 'Self-hosted data toolbox (web app and REST API) for cleaning, deduplicating, validating, converting, and masking CSV, TSV, Excel (.xlsx), and JSON/JSONL files.';
+  }
+  if (repo.name === 'safar-mvp') {
+    return 'AI-assisted, budget-aware trip planning for short getaways (SIH 2026).';
+  }
+  if (repo.name === 'alshadh-portfolio') {
+    return 'Personal developer portfolio in Obsidian Telemetry (React 19, Vite, daily sync).';
+  }
   if (repo.name === 'careeros-ai') {
     return (
       repo.description ||
@@ -327,12 +351,14 @@ function buildRepoCardSvg(repo, { featured = false } = {}) {
 }
 
 function buildProjectsFooterSvg(data) {
+  const privCount = data.totals.privateRepos;
+  const privLabel = privCount === 1 ? 'PRIVATE REPO' : 'PRIVATE REPOS';
   return `<svg width="820" height="84" viewBox="0 0 820 84" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Non-public builds TableWatch AI and Avishkar plus private repo count">
   <title>Off-GitHub Builds and Private Totals</title>
   <rect width="820" height="84" rx="14" fill="#11151B" />
   <rect x="1" y="1" width="818" height="82" rx="13" stroke="rgba(243,245,247,0.12)" stroke-dasharray="5 5" />
   <text x="26" y="34" font-family="${FONT_MONO}" font-size="12" fill="#FFD166">NO PUBLIC REPO: TableWatch AI (YOLOv8, OpenCV, Socket.IO) · Avishkar (Team Project · Synthetic-data audit)</text>
-  <text x="26" y="60" font-family="${FONT_MONO}" font-size="12" fill="#8B95A5">PRIVACY GUARDRAIL: ${String(data.totals.privateRepos).padStart(2, '0')} PRIVATE REPOS TRACKED IN TOTALS ONLY · VIEW ALL PROJECTS AT #PROJECTS -&gt;</text>
+  <text x="26" y="60" font-family="${FONT_MONO}" font-size="12" fill="#8B95A5">PRIVACY GUARDRAIL: ${String(privCount).padStart(2, '0')} ${privLabel} TRACKED IN TOTALS ONLY · VIEW ALL PROJECTS AT #PROJECTS -&gt;</text>
 </svg>
 `;
 }
@@ -541,6 +567,7 @@ function buildTelemetryPanelSvg(data) {
 
 function orderPublicRepos(repos) {
   const priority = [
+    ...FEATURED_REPOS,
     'careeros-ai',
     'skinguard-ai',
     'bipartite-resonance',
@@ -550,6 +577,8 @@ function orderPublicRepos(repos) {
     'expense-categorizer',
     'Feedback_engine_frontend',
     'alshadnjr',
+    'safar-mvp',
+    'alshadh-portfolio',
   ];
   return [...repos].sort((a, b) => {
     const ia = priority.indexOf(a.name);
@@ -562,8 +591,16 @@ function orderPublicRepos(repos) {
 }
 
 function buildReadmeMd(orderedRepos) {
-  const featured = orderedRepos.find((r) => r.name === 'careeros-ai');
-  const others = orderedRepos.filter((r) => r.name !== 'careeros-ai');
+  const featured = FEATURED_REPOS.map((name) => orderedRepos.find((r) => r.name === name)).filter(
+    Boolean
+  );
+  const others = orderedRepos.filter((r) => !FEATURED_REPOS.includes(r.name));
+
+  const featuredBlocks = featured.map(
+    (repo) => `<a href="${repo.url}">
+    <img src="./assets/repo-${repo.name}.svg" alt="${esc(REPO_DISPLAY_TITLES[repo.name] || repo.name)}: ${esc(repoDescription(repo))}" width="100%" />
+  </a>`
+  );
 
   const pairs = [];
   for (let i = 0; i < others.length; i += 2) {
@@ -615,13 +652,7 @@ function buildReadmeMd(orderedRepos) {
 
   <br />
 
-  ${
-    featured
-      ? `<a href="${featured.url}">
-    <img src="./assets/repo-${featured.name}.svg" alt="${esc(featured.name)}: ${esc(repoDescription(featured))}" width="100%" />
-  </a>\n\n  <br />`
-      : ''
-  }
+  ${featuredBlocks.length > 0 ? `${featuredBlocks.join('\n\n  <br />\n\n  ')}\n\n  <br />` : ''}
 
   ${pairs.join('\n\n  <br />\n\n  ')}
 
@@ -689,7 +720,7 @@ async function main() {
     writes.push(
       fs.writeFile(
         path.join(ASSETS_DIR, `repo-${repo.name}.svg`),
-        buildRepoCardSvg(repo, { featured: repo.name === 'careeros-ai' }),
+        buildRepoCardSvg(repo, { featured: FEATURED_REPOS.includes(repo.name) }),
         'utf8'
       )
     );
