@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:37:26.296Z",
+  "generatedAt": "2026-12-26T08:41:29.576Z",
   "profile": {
     "login": "alshadnjr",
     "name": "Alshadh",
@@ -8,15 +8,15 @@
   },
   "totals": {
     "publicRepos": 14,
-    "privateRepos": 1,
-    "totalContributions": 267,
-    "commitContributions": 215,
-    "pullRequestContributions": 21,
-    "repositoryContributions": 15,
+    "privateRepos": 0,
+    "totalContributions": 271,
+    "commitContributions": 218,
+    "pullRequestContributions": 23,
+    "repositoryContributions": 14,
     "restrictedContributionsCount": 0
   },
   "contributionCalendar": {
-    "totalContributions": 267,
+    "totalContributions": 271,
     "weeks": [
       [
         {
@@ -1109,8 +1109,8 @@
         },
         {
           "date": "2026-07-15",
-          "count": 2,
-          "level": "FIRST_QUARTILE"
+          "count": 0,
+          "level": "NONE"
         },
         {
           "date": "2026-07-16",
@@ -1872,7 +1872,7 @@
         {
           "date": "2026-12-06",
           "count": 18,
-          "level": "THIRD_QUARTILE"
+          "level": "SECOND_QUARTILE"
         },
         {
           "date": "2026-12-07",
@@ -1913,12 +1913,12 @@
         },
         {
           "date": "2026-12-14",
-          "count": 0,
-          "level": "NONE"
+          "count": 3,
+          "level": "FIRST_QUARTILE"
         },
         {
           "date": "2026-12-15",
-          "count": 41,
+          "count": 38,
           "level": "FOURTH_QUARTILE"
         },
         {
@@ -1939,7 +1939,7 @@
         {
           "date": "2026-12-19",
           "count": 32,
-          "level": "FOURTH_QUARTILE"
+          "level": "THIRD_QUARTILE"
         }
       ],
       [
@@ -1956,7 +1956,7 @@
         {
           "date": "2026-12-22",
           "count": 26,
-          "level": "FOURTH_QUARTILE"
+          "level": "THIRD_QUARTILE"
         },
         {
           "date": "2026-12-23",
@@ -1975,7 +1975,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 40,
+          "count": 46,
           "level": "FOURTH_QUARTILE"
         }
       ]
@@ -1985,13 +1985,13 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 3042622,
+      "bytes": 3049039,
       "percentage": 57.7
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 1016706,
+      "bytes": 1019596,
       "percentage": 19.3
     },
     {
@@ -2073,6 +2073,68 @@
   ],
   "publicRepos": [
     {
+      "name": "alshadnjr",
+      "description": "GitHub profile README",
+      "url": "https://github.com/alshadnjr/alshadnjr",
+      "homepageUrl": null,
+      "createdAt": "2026-12-14T20:00:09Z",
+      "updatedAt": "2026-12-22T06:19:10Z",
+      "pushedAt": "2026-12-26T05:41:00Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": null,
+      "languages": [],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 5,
+      "totalBranchCommits": 5,
+      "confirmedTools": [],
+      "manifestsRead": []
+    },
+    {
+      "name": "alshadh-portfolio",
+      "description": "Alshadh developer portfolio (Obsidian Telemetry, React, Vite, Framer Motion)",
+      "url": "https://github.com/alshadnjr/alshadh-portfolio",
+      "homepageUrl": null,
+      "createdAt": "2026-12-14T21:23:17Z",
+      "updatedAt": "2026-12-14T21:23:27Z",
+      "pushedAt": "2026-12-26T05:40:55Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 111718
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 22897
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 919
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 4,
+      "totalBranchCommits": 15,
+      "confirmedTools": [
+        "Framer Motion",
+        "React",
+        "Vite"
+      ],
+      "manifestsRead": [
+        "package.json"
+      ]
+    },
+    {
       "name": "Feedback_engine",
       "description": "Improving and updating the frontend of the feedback engine",
       "url": "https://github.com/alshadnjr/Feedback_engine",
@@ -2088,7 +2150,7 @@
         {
           "name": "Python",
           "color": "#3572A5",
-          "bytes": 2164777
+          "bytes": 2171194
         },
         {
           "name": "Shell",
@@ -2364,68 +2426,6 @@
       "manifestsRead": [
         "requirements.txt"
       ]
-    },
-    {
-      "name": "alshadh-portfolio",
-      "description": "Alshadh developer portfolio (Obsidian Telemetry, React, Vite, Framer Motion)",
-      "url": "https://github.com/alshadnjr/alshadh-portfolio",
-      "homepageUrl": null,
-      "createdAt": "2026-12-14T21:23:17Z",
-      "updatedAt": "2026-12-14T21:23:27Z",
-      "pushedAt": "2026-12-25T09:03:05Z",
-      "isFork": false,
-      "stars": 0,
-      "forks": 0,
-      "primaryLanguage": "JavaScript",
-      "languages": [
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 108828
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 22897
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 919
-        }
-      ],
-      "topics": [],
-      "defaultBranch": "main",
-      "myCommits": 2,
-      "totalBranchCommits": 13,
-      "confirmedTools": [
-        "Framer Motion",
-        "React",
-        "Vite"
-      ],
-      "manifestsRead": [
-        "package.json"
-      ]
-    },
-    {
-      "name": "alshadnjr",
-      "description": "GitHub profile README",
-      "url": "https://github.com/alshadnjr/alshadnjr",
-      "homepageUrl": null,
-      "createdAt": "2026-12-14T20:00:09Z",
-      "updatedAt": "2026-12-22T06:19:10Z",
-      "pushedAt": "2026-12-24T15:09:45Z",
-      "isFork": false,
-      "stars": 0,
-      "forks": 0,
-      "primaryLanguage": null,
-      "languages": [],
-      "topics": [],
-      "defaultBranch": "main",
-      "myCommits": 3,
-      "totalBranchCommits": 3,
-      "confirmedTools": [],
-      "manifestsRead": []
     },
     {
       "name": "safar-mvp",
