@@ -11,9 +11,27 @@ import {
   Users,
 } from 'lucide-react';
 
+const EXCLUDED_PUBLIC_REPOS = new Set(['alshadh-portfolio']);
+
 const REPO_ALIAS = {
   'bipartite-resonance': 'bipartite-resonance (MelodyMap)',
   'minimum-cost-emergency-network': 'minimum-cost-emergency-network (Emergency-Network MST)',
+  Feedback_engine: 'Feedback_engine (Team project, my fork)',
+};
+
+const REPO_DESCRIPTION_OVERRIDES = {
+  'minimum-cost-emergency-network':
+    'Prim vs Kruskal Minimum Spanning Tree (MST) network modeling 1,255 Bengaluru emergency facilities with a Streamlit dashboard and Flask API.',
+  bookflow:
+    'Full-stack appointment booking web application for small businesses, built with React, Vite, Express, and MongoDB.',
+  'expense-categorizer':
+    'Full-stack web application that classifies bank transaction descriptions into spending categories using a TF-IDF + Logistic Regression model served by FastAPI, with a React (Vite) and Chart.js frontend.',
+  'detent-relay':
+    'Tactile manual gear shifter companion app for Gemini CLI with real-time tmux synchronization (Electron, React, Framer Motion, Web Audio API).',
+  'bipartite-resonance':
+    'Graph-based music recommendation system built with Python, NetworkX, Pandas, Matplotlib, and Streamlit using weighted Jaccard similarity.',
+  Feedback_engine:
+    'Team project (my fork, Team ZE26R13): multilingual Voice-of-Store feedback classification, safety triage, regional briefs, and emerging-issue detection for ZENITH\'26 RT-05.',
 };
 
 const OFF_GITHUB_PROJECTS = [
@@ -55,6 +73,9 @@ function formatDate(iso) {
 }
 
 function getRepoSummaryCopy(repo) {
+  if (REPO_DESCRIPTION_OVERRIDES[repo.name]) {
+    return REPO_DESCRIPTION_OVERRIDES[repo.name];
+  }
   if (repo.name === 'careeros-ai') {
     return (
       repo.description ||
@@ -80,7 +101,9 @@ export default function Projects({ githubData, loading }) {
   const [expandedIds, setExpandedIds] = useState({});
 
   const publicRepos = useMemo(() => {
-    const list = [...(githubData?.publicRepos || [])];
+    const list = [...(githubData?.publicRepos || [])].filter(
+      (repo) => !EXCLUDED_PUBLIC_REPOS.has(repo.name)
+    );
     return list.sort((a, b) => {
       if (a.name === 'careeros-ai') return -1;
       if (b.name === 'careeros-ai') return 1;

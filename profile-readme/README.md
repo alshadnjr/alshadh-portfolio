@@ -43,25 +43,37 @@
 
   <a href="https://github.com/alshadnjr/skinguard-ai"><img src="./assets/repo-skinguard-ai.svg" alt="skinguard-ai: Full-stack wound-healing monitor and skin-lesion screening prototype (React, Express, FastAPI, PyTorch)." width="402" /></a>
   &nbsp;
-  <a href="https://github.com/alshadnjr/bipartite-resonance"><img src="./assets/repo-bipartite-resonance.svg" alt="bipartite-resonance · MelodyMap: MelodyMap: graph-based music recommendation system (Streamlit, NetworkX)" width="402" /></a>
+  <a href="https://github.com/alshadnjr/bipartite-resonance"><img src="./assets/repo-bipartite-resonance.svg" alt="bipartite-resonance · MelodyMap: Graph-based music recommendation system built with Python, NetworkX, Pandas, Matplotlib, and Streamlit using weighted Jaccard similarity." width="402" /></a>
 
   <br />
 
-  <a href="https://github.com/alshadnjr/minimum-cost-emergency-network"><img src="./assets/repo-minimum-cost-emergency-network.svg" alt="minimum-cost-emergency-network · MST: Prim vs Kruskal MST network of 1,255 Bengaluru emergency facilities with a Streamlit dashboard (DMGT project)" width="402" /></a>
+  <a href="https://github.com/alshadnjr/minimum-cost-emergency-network"><img src="./assets/repo-minimum-cost-emergency-network.svg" alt="minimum-cost-emergency-network · MST: Prim vs Kruskal Minimum Spanning Tree (MST) network modeling 1,255 Bengaluru emergency facilities with a Streamlit dashboard and Flask API." width="402" /></a>
   &nbsp;
-  <a href="https://github.com/alshadnjr/detent-relay"><img src="./assets/repo-detent-relay.svg" alt="detent-relay: Car-style gear shifter to switch Gemini CLI models live" width="402" /></a>
+  <a href="https://github.com/alshadnjr/detent-relay"><img src="./assets/repo-detent-relay.svg" alt="detent-relay: Tactile manual gear shifter companion app for Gemini CLI with real-time tmux synchronization (Electron, React, Framer Motion, Web Audio API)." width="402" /></a>
 
   <br />
 
-  <a href="https://github.com/alshadnjr/bookflow"><img src="./assets/repo-bookflow.svg" alt="bookflow: Full-stack service booking and scheduling web app with Stripe checkout (React, Express, MongoDB)" width="402" /></a>
+  <a href="https://github.com/alshadnjr/bookflow"><img src="./assets/repo-bookflow.svg" alt="bookflow: Full-stack appointment booking web application for small businesses, built with React, Vite, Express, and MongoDB." width="402" /></a>
   &nbsp;
-  <a href="https://github.com/alshadnjr/expense-categorizer"><img src="./assets/repo-expense-categorizer.svg" alt="expense-categorizer: ML-powered bank transaction expense categorizer with FastAPI, scikit-learn, and React dashboard" width="402" /></a>
+  <a href="https://github.com/alshadnjr/expense-categorizer"><img src="./assets/repo-expense-categorizer.svg" alt="expense-categorizer: Full-stack web application that classifies bank transaction descriptions into spending categories using a TF-IDF + Logistic Regression model served by FastAPI, with a React (Vite) and Chart.js frontend." width="402" /></a>
 
   <br />
 
-  <a href="https://github.com/alshadnjr/Feedback_engine_frontend"><img src="./assets/repo-Feedback_engine_frontend.svg" alt="Feedback_engine_frontend: Improving and updating the frontend of the feedback engine" width="402" /></a>
+  <a href="https://github.com/alshadnjr/Feedback_engine"><img src="./assets/repo-Feedback_engine.svg" alt="Feedback_engine · Team project (fork): Team project (my fork, Team ZE26R13): multilingual Voice-of-Store feedback classification, safety triage, regional briefs, and emerging-issue detection for ZENITH&#39;26 RT-05." width="402" /></a>
   &nbsp;
   <a href="https://github.com/alshadnjr/alshadnjr"><img src="./assets/repo-alshadnjr.svg" alt="alshadnjr: GitHub profile README" width="402" /></a>
+
+  <br />
+
+  <a href="https://github.com/alshadnjr/pii-shield"><img src="./assets/repo-pii-shield.svg" alt="pii-shield: Privacy proxy that detects and masks personal data before prompts reach AI models" width="402" /></a>
+  &nbsp;
+  <a href="https://github.com/alshadnjr/replaylab-ai"><img src="./assets/repo-replaylab-ai.svg" alt="replaylab-ai: Turn a failed agent run into a CI test. Local-first time-travel debugger, OpenAI-compatible proxy, and regression suite for AI agents." width="402" /></a>
+
+  <br />
+
+  <a href="https://github.com/alshadnjr/safar-mvp"><img src="./assets/repo-safar-mvp.svg" alt="safar-mvp: SAFAR: AI tourism trip-planner (Smart India Hackathon 2026 MVP)" width="402" /></a>
+  &nbsp;
+  <a href="https://github.com/alshadnjr/tidelint"><img src="./assets/repo-tidelint.svg" alt="tidelint: Self-hosted data toolbox for cleaning, deduplicating, validating, converting, and masking CSV, Excel, and JSON files." width="402" /></a>
 
   <br /><br />
 

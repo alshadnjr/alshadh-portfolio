@@ -25,9 +25,27 @@ const ALL_REPOS_URL = 'https://github.com/alshadnjr?tab=repositories';
 const FONT_DISPLAY = `-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif`;
 const FONT_MONO = `ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace`;
 
+const EXCLUDED_PUBLIC_REPOS = new Set(['alshadh-portfolio']);
+
 const REPO_DISPLAY_TITLES = {
   'bipartite-resonance': 'bipartite-resonance · MelodyMap',
   'minimum-cost-emergency-network': 'minimum-cost-emergency-network · MST',
+  Feedback_engine: 'Feedback_engine · Team project (fork)',
+};
+
+const REPO_DESCRIPTION_OVERRIDES = {
+  'minimum-cost-emergency-network':
+    'Prim vs Kruskal Minimum Spanning Tree (MST) network modeling 1,255 Bengaluru emergency facilities with a Streamlit dashboard and Flask API.',
+  bookflow:
+    'Full-stack appointment booking web application for small businesses, built with React, Vite, Express, and MongoDB.',
+  'expense-categorizer':
+    'Full-stack web application that classifies bank transaction descriptions into spending categories using a TF-IDF + Logistic Regression model served by FastAPI, with a React (Vite) and Chart.js frontend.',
+  'detent-relay':
+    'Tactile manual gear shifter companion app for Gemini CLI with real-time tmux synchronization (Electron, React, Framer Motion, Web Audio API).',
+  'bipartite-resonance':
+    'Graph-based music recommendation system built with Python, NetworkX, Pandas, Matplotlib, and Streamlit using weighted Jaccard similarity.',
+  Feedback_engine:
+    'Team project (my fork, Team ZE26R13): multilingual Voice-of-Store feedback classification, safety triage, regional briefs, and emerging-issue detection for ZENITH\'26 RT-05.',
 };
 
 function esc(value) {
@@ -80,6 +98,9 @@ function heatFill(level) {
 }
 
 function repoDescription(repo) {
+  if (REPO_DESCRIPTION_OVERRIDES[repo.name]) {
+    return REPO_DESCRIPTION_OVERRIDES[repo.name];
+  }
   if (repo.name === 'careeros-ai') {
     return (
       repo.description ||
@@ -424,7 +445,9 @@ function buildTelemetryPanelSvg(data) {
     )
     .join('');
 
-  const sortedRepos = [...data.publicRepos].sort((a, b) => (b.myCommits || 0) - (a.myCommits || 0));
+  const sortedRepos = [...data.publicRepos]
+    .filter((r) => !EXCLUDED_PUBLIC_REPOS.has(r.name))
+    .sort((a, b) => (b.myCommits || 0) - (a.myCommits || 0));
   const maxCommits = Math.max(1, ...sortedRepos.map((r) => r.myCommits || 0));
   const bottomBoxH = Math.max(168, 56 + sortedRepos.length * 29);
   const totalH = 298 + bottomBoxH + 18;
@@ -548,10 +571,12 @@ function orderPublicRepos(repos) {
     'detent-relay',
     'bookflow',
     'expense-categorizer',
-    'Feedback_engine_frontend',
+    'Feedback_engine',
     'alshadnjr',
   ];
-  return [...repos].sort((a, b) => {
+  return [...repos]
+    .filter((r) => !EXCLUDED_PUBLIC_REPOS.has(r.name))
+    .sort((a, b) => {
     const ia = priority.indexOf(a.name);
     const ib = priority.indexOf(b.name);
     if (ia !== -1 && ib !== -1) return ia - ib;
