@@ -1,15 +1,9 @@
 import React, { useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import {
-  ChevronDown,
-  ChevronUp,
-  ExternalLink,
-  GitBranch,
-  Lock,
-  Search,
-  Star,
-  Users,
-} from 'lucide-react';
+import { ArrowUpRight, Plus, Search } from 'lucide-react';
+import { EASE } from '../lib/motion';
+import Gallery from './Gallery';
+import Headline from './Headline';
 
 const EXCLUDED_PUBLIC_REPOS = new Set(['alshadh-portfolio']);
 
@@ -40,7 +34,7 @@ const OFF_GITHUB_PROJECTS = [
     name: 'TableWatch AI',
     badge: 'No public repo',
     teamProject: false,
-    category: 'Computer Vision · Real-Time',
+    category: 'Computer vision',
     description:
       'Real-time restaurant monitoring pipeline built with computer vision to track table occupancy and service status.',
     languages: ['Python', 'JavaScript'],
@@ -53,7 +47,7 @@ const OFF_GITHUB_PROJECTS = [
     name: 'Avishkar',
     badge: 'No public repo',
     teamProject: true,
-    category: 'Team Project · Data Auditing',
+    category: 'Team project',
     description:
       'Synthetic-data audit tool built collaboratively with the Avishkar team to inspect dataset quality and anomalies.',
     languages: ['Python'],
@@ -64,8 +58,8 @@ const OFF_GITHUB_PROJECTS = [
 ];
 
 function formatDate(iso) {
-  if (!iso) return 'N/A';
-  return new Date(iso).toLocaleDateString('en-US', {
+  if (!iso) return 'Unknown';
+  return new Date(iso).toLocaleDateString('en-GB', {
     year: 'numeric',
     month: 'short',
     day: 'numeric',
@@ -90,7 +84,7 @@ function getRepoSummaryCopy(repo) {
     );
   }
   if (repo.name === 'alshadnjr') {
-    return repo.description || 'GitHub profile README repository with Obsidian Telemetry header.';
+    return repo.description || 'The README on my GitHub profile, with animated artwork and live activity.';
   }
   return repo.description || 'Public GitHub repository.';
 }
@@ -164,324 +158,106 @@ export default function Projects({ githubData, loading }) {
   };
 
   const privateCount = githubData?.totals?.privateRepos ?? 0;
+  const resultCount = filteredPublicRepos.length + filteredOffGithub.length;
+
+  const rows = [
+    ...filteredPublicRepos.map((repo) => ({
+      id: repo.name,
+      name: REPO_ALIAS[repo.name] || repo.name,
+      desc: getRepoSummaryCopy(repo),
+      langs: (repo.languages || []).slice(0, 3).map((l) => l.name),
+      note: formatDate(repo.pushedAt || repo.updatedAt),
+      url: repo.url,
+      facts: [
+        repo.totalBranchCommits !== repo.myCommits
+          ? `${repo.myCommits} of ${repo.totalBranchCommits} commits are mine`
+          : `${repo.myCommits} commits`,
+        repo.stars > 0 && `${repo.stars} ${repo.stars === 1 ? 'star' : 'stars'}`,
+        repo.isFork && 'Fork',
+      ].filter(Boolean),
+      tools: repo.confirmedTools || [],
+      detail: repo.manifestsRead?.length ? `Tools found in ${repo.manifestsRead.join(', ')}.` : null,
+    })),
+    ...filteredOffGithub.map((p) => ({
+      id: p.id, name: p.name, desc: p.description, langs: p.languages, note: p.badge,
+      facts: [p.category], tools: p.tools, detail: p.highlights,
+    })),
+  ];
 
   return (
-    <section
-      id="projects"
-      className="section-shell surface-alt"
-      aria-labelledby="projects-heading"
-    >
-      <div className="section-inner">
-        <div className="section-header">
-          <div>
-            <div className="section-kicker">02 // Repository Matrix &amp; Builds</div>
-            <h2 id="projects-heading" className="section-title">
-              Shipped Public Repos &amp; Selected Systems
-            </h2>
-          </div>
-          <p className="section-subtitle">
-            Public repositories loaded dynamically from GitHub data, alongside local/hackathon
-            builds without public repos.
-          </p>
+    <section id="projects" className="section projects" data-section aria-labelledby="projects-heading">
+      <Headline id="projects-heading" lines={['Selected', 'projects']} />
+      <Gallery />
+
+      <div className="index">
+        <div className="index-head">
+          <h3>Every project</h3>
+          <p>My public repositories, loaded live from GitHub, plus two builds without a public repo.</p>
         </div>
 
-        <div className="projects-toolbar">
-          <div className="search-box">
-            <Search size={17} className="search-icon" aria-hidden="true" />
-            <label htmlFor="project-search" className="sr-only">
-              Search projects by name, description, language, or tool
-            </label>
-            <input
-              id="project-search"
-              type="search"
-              className="search-input"
-              placeholder="Search repos, languages, or tools..."
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-            />
-          </div>
-
-          <div className="filter-pills" role="group" aria-label="Filter projects by language">
-            {filterLanguages.map((lang) => (
-              <button
-                key={lang}
-                type="button"
-                className={`filter-pill${activeLang === lang ? ' active' : ''}`}
-                aria-pressed={activeLang === lang}
-                onClick={() => setActiveLang(lang)}
-              >
-                {lang}
-              </button>
-            ))}
-          </div>
+        <div className="search">
+          <Search size={22} aria-hidden="true" />
+          <label htmlFor="project-search" className="sr-only">Search projects by name, language or tool</label>
+          <input id="project-search" type="search" placeholder="Name, language or tool" value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)} />
         </div>
+
+        <div className="filters" role="group" aria-label="Filter projects by language">
+          {filterLanguages.map((lang) => (
+            <button key={lang} type="button" aria-pressed={activeLang === lang} onClick={() => setActiveLang(lang)}>
+              {activeLang === lang && <motion.span layoutId="filter" className="filter-fill" transition={{ type: 'spring', stiffness: 420, damping: 34 }} />}
+              <span>{lang}</span>
+            </button>
+          ))}
+        </div>
+        <p className="sr-only" role="status">{loading && !publicRepos.length ? 'Loading projects' : `${resultCount} projects shown`}</p>
 
         {loading && !publicRepos.length ? (
-          <div className="card-panel mono-label" role="status" aria-live="polite">
-            SYNCING PUBLIC REPOSITORIES FROM GITHUB TELEMETRY...
-          </div>
-        ) : filteredPublicRepos.length > 0 ? (
-          <div className="bento-grid">
-            {filteredPublicRepos.map((repo) => {
-              const isFeatured = repo.name === 'careeros-ai';
-              const isExpanded = Boolean(expandedIds[repo.name]);
-              const commitLabel =
-                repo.totalBranchCommits !== repo.myCommits
-                  ? `${repo.myCommits} authored (${repo.totalBranchCommits} branch total)`
-                  : `${repo.myCommits} commits`;
-
-              return (
-                <motion.article
-                  key={repo.name}
-                  layout="position"
-                  className={`project-card${isFeatured ? ' featured' : ''}`}
-                >
-                  <div>
-                    <div className="project-card-top">
-                      <div>
-                        <span className="mono-label">
-                          {isFeatured
-                            ? 'FEATURED // FULL-STACK PLATFORM'
-                            : repo.isFork
-                            ? 'PUBLIC REPO · FORK'
-                            : 'PUBLIC REPO'}
-                        </span>
-                        <h3 className="project-title">{REPO_ALIAS[repo.name] || repo.name}</h3>
-                      </div>
-                      <div className="tag-row">
-                        {isFeatured && <span className="tech-chip accent">Featured</span>}
-                        <span className="tech-chip" title="Updated date">
-                          Updated {formatDate(repo.pushedAt || repo.updatedAt)}
-                        </span>
-                      </div>
-                    </div>
-
-                    <p className="project-desc" style={{ marginTop: 12 }}>
-                      {getRepoSummaryCopy(repo)}
-                    </p>
-
-                    {repo.languages?.length > 0 && (
-                      <div className="tag-row" style={{ marginTop: 14 }}>
-                        {repo.languages.map((lang) => (
-                          <span key={lang.name} className="tech-chip">
-                            <span
-                              className="lang-dot"
-                              style={{ backgroundColor: lang.color }}
-                              aria-hidden="true"
-                            />
-                            {lang.name}
-                          </span>
-                        ))}
-                      </div>
-                    )}
-                  </div>
-
-                  <div>
-                    <div className="project-meta-row">
-                      <span className="mono-label" style={{ display: 'inline-flex', gap: 12 }}>
-                        <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
-                          <GitBranch size={13} aria-hidden="true" />
-                          {commitLabel}
-                        </span>
-                        <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
-                          <Star size={13} aria-hidden="true" />
-                          {repo.stars}
-                        </span>
-                      </span>
-
-                      <div className="project-actions">
-                        <button
-                          type="button"
-                          className="repo-action-btn"
-                          aria-expanded={isExpanded}
-                          aria-controls={`details-${repo.name}`}
-                          onClick={() => toggleExpand(repo.name)}
-                        >
-                          {isExpanded ? 'Less' : 'Inspect stack'}
-                          {isExpanded ? <ChevronUp size={15} /> : <ChevronDown size={15} />}
+          <p className="index-empty">Loading projects from GitHub…</p>
+        ) : rows.length ? (
+          <ul className="rows">
+            <AnimatePresence initial={false} mode="popLayout">
+              {rows.map((row) => {
+                const open = Boolean(expandedIds[row.id]);
+                return (
+                  <motion.li key={row.id} layout="position" initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.4, ease: EASE }} className={`row${open ? ' open' : ''}`}>
+                    <div className="row-main">
+                      <h4>{row.name}</h4>
+                      <p className="row-desc">{row.desc}</p>
+                      <p className="row-side"><span>{row.langs.join(', ') || 'Markdown'}</span><span>{row.note}</span></p>
+                      <div className="row-actions">
+                        <button type="button" aria-expanded={open} aria-controls={`details-${row.id}`} onClick={() => toggleExpand(row.id)}>
+                          <Plus size={22} aria-hidden="true" /><span className="sr-only">{open ? 'Hide' : 'Show'} details for {row.name}</span>
                         </button>
-                        <a
-                          href={repo.url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="repo-action-btn primary"
-                        >
-                          GitHub <ExternalLink size={14} aria-hidden="true" />
-                        </a>
+                        {row.url && <a href={row.url} target="_blank" rel="noopener noreferrer"><ArrowUpRight size={22} aria-hidden="true" /><span className="sr-only">{row.name} on GitHub</span></a>}
                       </div>
                     </div>
-
                     <AnimatePresence initial={false}>
-                      {isExpanded && (
-                        <motion.div
-                          id={`details-${repo.name}`}
-                          className="project-drawer"
-                          initial={{ opacity: 0, height: 0 }}
-                          animate={{ opacity: 1, height: 'auto' }}
-                          exit={{ opacity: 0, height: 0 }}
-                          transition={{ duration: 0.22 }}
-                        >
+                      {open && (
+                        <motion.div id={`details-${row.id}`} className="row-detail" initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.4, ease: EASE }}>
                           <div>
-                            <div className="mono-label" style={{ marginBottom: 8 }}>
-                              Verified Manifest Tools ({repo.manifestsRead?.join(', ') || 'Repo metadata'})
-                            </div>
-                            {repo.confirmedTools?.length > 0 ? (
-                              <div className="tag-row">
-                                {repo.confirmedTools.map((tool) => (
-                                  <span key={tool} className="tech-chip accent">
-                                    {tool}
-                                  </span>
-                                ))}
-                              </div>
-                            ) : (
-                              <span className="about-body" style={{ fontSize: '0.86rem' }}>
-                                Profile markdown &amp; SVG repository.
-                              </span>
-                            )}
+                            <p>{row.facts.join('. ')}.{row.detail ? ` ${row.detail}` : ''}</p>
+                            {row.tools.length > 0 && <ul className="plain-list">{row.tools.map((t) => <li key={t}>{t}</li>)}</ul>}
                           </div>
                         </motion.div>
                       )}
                     </AnimatePresence>
-                  </div>
-                </motion.article>
-              );
-            })}
-          </div>
+                  </motion.li>
+                );
+              })}
+            </AnimatePresence>
+          </ul>
         ) : (
-          <div className="card-panel">
-            <p className="about-body">
-              No public repositories match &ldquo;{searchQuery}&rdquo; under filter{' '}
-              <strong>{activeLang}</strong>.
-            </p>
-            <button
-              type="button"
-              className="repo-action-btn primary"
-              style={{ marginTop: 12 }}
-              onClick={() => {
-                setSearchQuery('');
-                setActiveLang('All');
-              }}
-            >
-              Reset filters
-            </button>
+          <div className="index-empty">
+            <p>Nothing matches{searchQuery ? ` “${searchQuery}”` : ''}{activeLang !== 'All' ? ` in ${activeLang}` : ''}.</p>
+            <button type="button" className="btn" onClick={() => { setSearchQuery(''); setActiveLang('All'); }}>Show all projects</button>
           </div>
         )}
 
-        <div className="sub-heading-row">
-          <div>
-            <span className="mono-label">NON-PUBLIC CODEBASE BUILDS</span>
-            <h3 className="sub-heading-title">Selected Projects Without Public GitHub Repos</h3>
-          </div>
-          <span className="tech-chip warn">No public repo links</span>
-        </div>
-
-        <div className="bento-grid">
-          {filteredOffGithub.map((project) => {
-            const isExpanded = Boolean(expandedIds[project.id]);
-            return (
-              <motion.article
-                key={project.id}
-                layout="position"
-                className="project-card"
-              >
-                <div>
-                  <div className="project-card-top">
-                    <div>
-                      <span className="mono-label">{project.category}</span>
-                      <h4 className="project-title" style={{ fontSize: '1.3rem' }}>
-                        {project.name}
-                      </h4>
-                    </div>
-                    <div className="tag-row">
-                      {project.teamProject && (
-                        <span className="tech-chip accent">
-                          <Users size={12} aria-hidden="true" />
-                          Team Project
-                        </span>
-                      )}
-                      <span className="tech-chip warn">{project.badge}</span>
-                    </div>
-                  </div>
-
-                  <p className="project-desc" style={{ marginTop: 12 }}>
-                    {project.description}
-                  </p>
-
-                  <div className="tag-row" style={{ marginTop: 14 }}>
-                    {project.tools.map((tool) => (
-                      <span key={tool} className="tech-chip">
-                        {tool}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-
-                <div>
-                  <div className="project-meta-row">
-                    <span className="mono-label">STATUS // {project.badge.toUpperCase()}</span>
-                    <button
-                      type="button"
-                      className="repo-action-btn"
-                      aria-expanded={isExpanded}
-                      aria-controls={`details-${project.id}`}
-                      onClick={() => toggleExpand(project.id)}
-                    >
-                      {isExpanded ? 'Less' : 'Architecture note'}
-                      {isExpanded ? <ChevronUp size={15} /> : <ChevronDown size={15} />}
-                    </button>
-                  </div>
-
-                  <AnimatePresence initial={false}>
-                    {isExpanded && (
-                      <motion.div
-                        id={`details-${project.id}`}
-                        className="project-drawer"
-                        initial={{ opacity: 0, height: 0 }}
-                        animate={{ opacity: 1, height: 'auto' }}
-                        exit={{ opacity: 0, height: 0 }}
-                        transition={{ duration: 0.22 }}
-                      >
-                        <p className="about-body" style={{ fontSize: '0.9rem' }}>
-                          {project.highlights}
-                        </p>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
-                </div>
-              </motion.article>
-            );
-          })}
-        </div>
-
-        <div className="private-summary-banner" aria-label="Private repositories summary">
-          <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
-            <div
-              style={{
-                width: 42,
-                height: 42,
-                borderRadius: 10,
-                display: 'grid',
-                placeItems: 'center',
-                background: 'rgba(182, 255, 59, 0.08)',
-                border: '1px solid rgba(182, 255, 59, 0.24)',
-                color: '#B6FF3B',
-                flexShrink: 0,
-              }}
-            >
-              <Lock size={18} aria-hidden="true" />
-            </div>
-            <div>
-              <div className="mono-label">PRIVACY GUARDRAIL // TOTALS ONLY</div>
-              <div style={{ color: '#F3F5F7', fontWeight: 600, marginTop: 2 }}>
-                {String(privateCount).padStart(2, '0')} Private Repositories tracked in GitHub
-                activity totals
-              </div>
-            </div>
-          </div>
-          <span className="mono-label">
-            NAMES · DESCRIPTIONS · CODE · LINKS WITHHELD
-          </span>
-        </div>
+        {privateCount > 0 && (
+          <p className="private-note">
+            {privateCount === 1 ? 'One private repository counts' : `${privateCount} private repositories count`} toward my activity totals. Names and code stay private.
+          </p>
+        )}
       </div>
     </section>
   );

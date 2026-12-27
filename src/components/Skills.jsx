@@ -1,14 +1,12 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import { Brain, Cpu, Layout } from 'lucide-react';
+import React, { useLayoutEffect, useRef } from 'react';
+import { gsap, MOTION_OK, ScrollTrigger, useOnScreen } from '../lib/motion';
+import Headline from './Headline';
 
 const SKILL_GROUPS = [
   {
     id: 'web',
-    code: 'STACK 01 // FULL-STACK',
-    title: 'Web Engineering',
-    icon: Layout,
-    summary: 'Frontend, APIs, auth, databases & desktop packaging used in production repositories.',
+    title: 'Web',
+    summary: 'Interfaces, APIs, auth, databases and desktop apps.',
     tools: [
       'React',
       'Next.js',
@@ -35,10 +33,8 @@ const SKILL_GROUPS = [
   },
   {
     id: 'aiml',
-    code: 'STACK 02 // INTELLIGENCE',
-    title: 'AI / ML & Algorithms',
-    icon: Brain,
-    summary: 'Deep learning, computer vision, data pipelines & graph algorithms across Python projects.',
+    title: 'AI and ML',
+    summary: 'Deep learning, computer vision, data pipelines and graph algorithms.',
     tools: [
       'Python',
       'FastAPI',
@@ -58,114 +54,81 @@ const SKILL_GROUPS = [
       'Flask',
       'Gemini API',
       'NetworkX',
-      'Prim & Kruskal MST',
-      'Bipartite Graphs',
+      'Prim and Kruskal',
+      'Bipartite graphs',
     ],
   },
   {
     id: 'iot',
-    code: 'STACK 03 // CONNECTED HARDWARE',
-    title: 'IoT & Systems',
-    icon: Cpu,
-    summary: 'CSE-IoT engineering foundations, real-time telemetry buses & containerized workflows.',
+    title: 'IoT and systems',
+    summary: 'Sensor data, real-time messaging and containers.',
     tools: [
-      'CSE-IoT Architecture',
-      'Sensor Telemetry Streams',
-      'WebSockets / Socket.IO',
-      'Emergency Network Routing',
-      'REST API Design',
+      'IoT architecture',
+      'Sensor telemetry',
+      'WebSockets',
+      'Network routing',
+      'REST API design',
       'Docker',
-      'Shell Scripting',
-      'Makefile Automation',
-      'Git & GitHub Actions',
+      'Shell scripting',
+      'Makefiles',
+      'Git and GitHub Actions',
     ],
   },
 ];
 
-export default function Skills({ githubData }) {
-  const measuredLanguages = githubData?.languageBreakdown || [];
-
+/** Three woven bands. They drift on their own and run faster the faster you scroll. */
+function Ribbons() {
+  const ref = useRef(null);
+  useOnScreen(ref);
+  useLayoutEffect(() => {
+    const mm = gsap.matchMedia(ref);
+    mm.add(MOTION_OK, () => {
+      const runs = gsap.utils.toArray('.ribbon-run').map((run, i) =>
+        gsap.fromTo(run, { xPercent: i % 2 ? -50 : 0 }, { xPercent: i % 2 ? 0 : -50, duration: 38 + i * 6, ease: 'none', repeat: -1, paused: true }));
+      const speed = { v: 1 };
+      const settle = gsap.quickTo(speed, 'v', { duration: 0.8, ease: 'power2.out', onUpdate: () => runs.forEach((r) => r.timeScale(speed.v)) });
+      ScrollTrigger.create({
+        trigger: ref.current, start: 'top bottom', end: 'bottom top',
+        onToggle: (self) => runs.forEach((r) => (self.isActive ? r.play() : r.pause())),
+        onUpdate: (self) => settle(1 + Math.min(7, Math.abs(self.getVelocity()) / 260)),
+      });
+      const calm = () => settle(1);
+      ScrollTrigger.addEventListener('scrollEnd', calm);
+      return () => ScrollTrigger.removeEventListener('scrollEnd', calm);
+    });
+    return () => mm.revert();
+  }, []);
   return (
-    <section
-      id="skills"
-      className="section-shell surface-alt"
-      aria-labelledby="skills-heading"
-    >
-      <div className="section-inner">
-        <div className="section-header">
-          <div>
-            <div className="section-kicker">04 // Technical Capabilities</div>
-            <h2 id="skills-heading" className="section-title">
-              Languages Measured From Code &amp; Domain Tooling
-            </h2>
+    <div ref={ref} className="ribbons" aria-hidden="true">
+      {SKILL_GROUPS.map((g) => (
+        <div key={g.id} className="ribbon">
+          <div className="ribbon-run">
+            {[0, 1].map((k) => <span key={k}>{g.tools.slice(0, 10).map((t) => <b key={t}>{t}</b>)}</span>)}
           </div>
-          <p className="section-subtitle">
-            Programming languages pulled from repository telemetry, paired with tools verified
-            in project code and engineering work. No invented skill percentages.
-          </p>
         </div>
+      ))}
+    </div>
+  );
+}
 
-        <div style={{ marginBottom: 14 }} className="mono-label">
-          MEASURED REPOSITORY LANGUAGES ({measuredLanguages.length})
-        </div>
-
-        <div className="measured-langs-strip" role="list" aria-label="Measured GitHub languages">
-          {measuredLanguages.map((lang) => (
-            <div key={lang.name} className="measured-lang-badge" role="listitem">
-              <span
-                className="lang-dot"
-                style={{ backgroundColor: lang.color }}
-                aria-hidden="true"
-              />
-              <span>{lang.name}</span>
-              <span className="mono-label" style={{ color: '#B6FF3B' }}>
-                {lang.percentage}%
-              </span>
-            </div>
-          ))}
-        </div>
-
-        <div className="skills-columns">
-          {SKILL_GROUPS.map((group, idx) => {
-            const Icon = group.icon;
-            return (
-              <motion.div
-                key={group.id}
-                className="card-panel"
-                initial={{ opacity: 0, y: 18 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.45, delay: idx * 0.06 }}
-              >
-                <span
-                  className="mono-label"
-                  style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}
-                >
-                  <Icon size={15} color="#B6FF3B" aria-hidden="true" />
-                  {group.code}
-                </span>
-                <h3 className="skill-group-title">{group.title}</h3>
-                <p className="about-body" style={{ fontSize: '0.88rem', marginBottom: 16 }}>
-                  {group.summary}
-                </p>
-
-                <div className="tag-row">
-                  {group.tools.map((tool) => (
-                    <span
-                      key={tool}
-                      className={`tech-chip${
-                        githubData?.confirmedRepoTools?.includes(tool) ? ' accent' : ''
-                      }`}
-                    >
-                      {tool}
-                    </span>
-                  ))}
-                </div>
-              </motion.div>
-            );
-          })}
-        </div>
+export default function Skills({ githubData }) {
+  const confirmed = new Set(githubData?.confirmedRepoTools || []);
+  return (
+    <section id="skills" className="section skills" data-section aria-labelledby="skills-heading">
+      <Headline id="skills-heading" lines={['What I', 'work with']} />
+      <Ribbons />
+      <div className="skill-groups">
+        {SKILL_GROUPS.map((g) => (
+          <div key={g.id} className="skill-group">
+            <h3>{g.title}</h3>
+            <p>{g.summary}</p>
+            <ul className="plain-list">
+              {g.tools.map((t) => <li key={t} className={confirmed.has(t) ? 'confirmed' : undefined}>{t}</li>)}
+            </ul>
+          </div>
+        ))}
       </div>
+      <p className="skills-note">Tools in bold were found in the code of my public repositories.</p>
     </section>
   );
 }
