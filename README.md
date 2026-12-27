@@ -1,12 +1,44 @@
 # Alshadh Portfolio
 
-Personal developer portfolio designed around **Obsidian Telemetry** (`#090B0E` matte obsidian canvas, `#B6FF3B` lime telemetry accents, `Space Grotesk` + `Inter` + `JetBrains Mono`).
+My personal portfolio, designed around moving silk. The cloth on the opening screen ripples under a mouse or a finger, and visitors can dye it in five palettes.
 
-## Architecture & Hosting
+**Live site:** https://alshadh-portfolio.vercel.app
 
-- **Frontend (`/`):** React 19 + Vite (`base: '/'`) configured for root Vercel deployment via [`vercel.json`](./vercel.json).
-- **Daily Telemetry Sync:** [`scripts/fetch-github.mjs`](./scripts/fetch-github.mjs) generates [`public/data/github.json`](./public/data/github.json) from GitHub GraphQL/REST telemetry (keeping private repositories strictly count-only and counting only commits authored by `@alshadnjr` on public/forked repositories).
-- **Automated Vercel Redeploy:** [`.github/workflows/update-github-data.yml`](./.github/workflows/update-github-data.yml) runs daily (`cron: '17 2 * * *'`), commits updated data when changed, and triggers a Vercel production redeploy via `VERCEL_DEPLOY_HOOK_URL` (and `PORTFOLIO_GH_TOKEN`). Zero tokens are shipped in client code.
+## What's inside
+
+- **Silk hero:** a WebGL shader with hand-drawn ALSHADH lettering that stitches itself on.
+- **Project gallery:** seven cards, each with its own abstract fabric. It slides sideways as you scroll on desktop and swipes on touch screens.
+- **Project index:** every public repository, with search, language filters and details.
+- **GitHub activity:** contributions, commits and languages, refreshed once a day.
+- **Phones and accessibility:** touch versions of the animations, keyboard navigation, and a complete still version for visitors who prefer reduced motion.
+
+## Design
+
+| Silk | Mist | Soft | Strong | Deep |
+|---|---|---|---|---|
+| Crimson | `#FBE4E3` | `#D72638` | `#98111E` | `#3F0D12` |
+| Rose gold | `#FADADD` | `#B66E79` | `#8C4E4F` | `#3B1F1B` |
+| Amethyst | `#E6C7E6` | `#A3779D` | `#663399` | `#2E1A47` |
+| Sapphire | `#D6E6F3` | `#A6C5D7` | `#0F52BA` | `#000926` |
+| Emerald | `#D1F2EB` | `#50C878` | `#0B6E4F` | `#013220` |
+
+Headlines are set in Anybody, a variable font that stretches as you scroll. Text is set in Hanken Grotesk. Both are self-hosted.
+
+## Built with
+
+React 19, Vite, WebGL 2, GSAP ScrollTrigger, Framer Motion and Lenis.
+
+| Path | What it does |
+|---|---|
+| [`src/components/Silk.jsx`](./src/components/Silk.jsx) | The silk shader and its ripples |
+| [`src/components/Patterns.jsx`](./src/components/Patterns.jsx) | The fabrics on the project cards |
+| [`src/components/Gallery.jsx`](./src/components/Gallery.jsx) | The scrolling and swiping project gallery |
+| [`src/lib/motion.js`](./src/lib/motion.js) | Smooth scrolling and shared motion settings |
+| [`src/styles/tokens.css`](./src/styles/tokens.css) | Palettes, type and base styles |
+
+## Updates and hosting
+
+Vercel deploys every push to `main`. Once a day, [a GitHub Action](./.github/workflows/update-github-data.yml) runs [`scripts/fetch-github.mjs`](./scripts/fetch-github.mjs) and commits the result to [`public/data/github.json`](./public/data/github.json), which triggers a new deploy. Private repositories are only ever counted, never named, and no tokens are shipped to the browser.
 
 ## Projects
 
@@ -17,16 +49,19 @@ Personal developer portfolio designed around **Obsidian Telemetry** (`#090B0E` m
 - [bipartite-resonance](https://github.com/alshadnjr/bipartite-resonance): Graph-based music recommendation system built with Python, NetworkX, Pandas, Matplotlib, and Streamlit using weighted Jaccard similarity.
 - [Feedback_engine](https://github.com/alshadnjr/Feedback_engine) (team project, my fork — Team ZE26R13): Multilingual Voice-of-Store feedback classification, safety triage, regional briefs, and emerging-issue detection for ZENITH'26 RT-05. Live demo: https://feedbackengine.perfectionists.me
 
-## Profile README Assets
-
-[`scripts/generate-readme-svgs.mjs`](./scripts/generate-readme-svgs.mjs) generates pure animated SVG cards (no JavaScript, iframes, or external CSS) under [`profile-readme/`](./profile-readme) for the `alshadnjr/alshadnjr` profile repository.
-
-## Local Development
+## Run it locally
 
 ```bash
 npm install
-GH_TOKEN=$(gh auth token) node scripts/fetch-github.mjs
-node scripts/generate-readme-svgs.mjs
-npm run build
 npm run dev
 ```
+
+The site opens at http://localhost:5190. To refresh the GitHub data yourself:
+
+```bash
+GH_TOKEN=$(gh auth token) node scripts/fetch-github.mjs
+```
+
+## Older files
+
+[`profile-readme/`](./profile-readme) and [`scripts/generate-readme-svgs.mjs`](./scripts/generate-readme-svgs.mjs) hold the previous artwork for my GitHub profile. The current version lives in [alshadnjr/alshadnjr](https://github.com/alshadnjr/alshadnjr).
