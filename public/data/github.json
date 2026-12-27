@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T07:29:28.339Z",
+  "generatedAt": "2026-12-27T08:51:39.597Z",
   "profile": {
     "login": "alshadnjr",
     "name": "Alshadh",
@@ -9,14 +9,14 @@
   "totals": {
     "publicRepos": 14,
     "privateRepos": 0,
-    "totalContributions": 318,
-    "commitContributions": 256,
-    "pullRequestContributions": 32,
+    "totalContributions": 320,
+    "commitContributions": 257,
+    "pullRequestContributions": 33,
     "repositoryContributions": 14,
     "restrictedContributionsCount": 0
   },
   "contributionCalendar": {
-    "totalContributions": 318,
+    "totalContributions": 320,
     "weeks": [
       [
         {
@@ -1945,7 +1945,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 46,
+          "count": 48,
           "level": "FOURTH_QUARTILE"
         }
       ]
@@ -1967,19 +1967,19 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 986056,
+      "bytes": 985307,
       "percentage": 17.4
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 204066,
+      "bytes": 204461,
       "percentage": 3.6
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 153258,
+      "bytes": 153342,
       "percentage": 2.7
     },
     {
@@ -2043,6 +2043,48 @@
   ],
   "publicRepos": [
     {
+      "name": "alshadh-portfolio",
+      "description": "My portfolio: an interactive silk-inspired site built with React, WebGL, GSAP and Framer Motion",
+      "url": "https://github.com/alshadnjr/alshadh-portfolio",
+      "homepageUrl": "https://alshadh-portfolio.vercel.app",
+      "createdAt": "2026-12-14T21:23:17Z",
+      "updatedAt": "2026-12-27T07:33:55Z",
+      "pushedAt": "2026-12-27T07:38:11Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 110969
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 23292
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 1003
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 6,
+      "totalBranchCommits": 19,
+      "confirmedTools": [
+        "Framer Motion",
+        "React",
+        "Vite"
+      ],
+      "manifestsRead": [
+        "package.json"
+      ]
+    },
+    {
       "name": "alshadnjr",
       "description": "GitHub profile README",
       "url": "https://github.com/alshadnjr/alshadnjr",
@@ -2067,48 +2109,6 @@
       "totalBranchCommits": 7,
       "confirmedTools": [],
       "manifestsRead": []
-    },
-    {
-      "name": "alshadh-portfolio",
-      "description": "Alshadh developer portfolio (Obsidian Telemetry, React, Vite, Framer Motion)",
-      "url": "https://github.com/alshadnjr/alshadh-portfolio",
-      "homepageUrl": null,
-      "createdAt": "2026-12-14T21:23:17Z",
-      "updatedAt": "2026-12-14T21:23:27Z",
-      "pushedAt": "2026-12-27T07:24:46Z",
-      "isFork": false,
-      "stars": 0,
-      "forks": 0,
-      "primaryLanguage": "JavaScript",
-      "languages": [
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 111718
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 22897
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 919
-        }
-      ],
-      "topics": [],
-      "defaultBranch": "main",
-      "myCommits": 5,
-      "totalBranchCommits": 17,
-      "confirmedTools": [
-        "Framer Motion",
-        "React",
-        "Vite"
-      ],
-      "manifestsRead": [
-        "package.json"
-      ]
     },
     {
       "name": "safar-mvp",
