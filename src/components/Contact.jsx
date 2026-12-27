@@ -1,104 +1,64 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import { Download, ExternalLink, FileText, Github, Mail } from 'lucide-react';
+import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { AnimatePresence, motion } from 'framer-motion';
+import { ArrowUpRight, Check, Copy, Download } from 'lucide-react';
+import { EMAIL, GITHUB_URL, GMAIL_URL, MAILTO_URL, RESUME_NAME, RESUME_URL } from '../lib/links';
+import { gsap, MOTION_OK } from '../lib/motion';
+import Headline from './Headline';
+import Magnetic from './Magnetic';
+import Silk from './Silk';
 
-const EMAIL = 'alshadnjr@gmail.com';
-const GMAIL_COMPOSE_URL = `https://mail.google.com/mail/?view=cm&fs=1&to=${EMAIL}`;
-const RESUME_URL = '/assets/Alshadh-Resume.pdf';
-const GITHUB_URL = 'https://github.com/alshadnjr';
+export default function Contact({ dye }) {
+  const ref = useRef(null);
+  const [copied, setCopied] = useState(false);
 
-export default function Contact() {
+  useEffect(() => {
+    if (!copied) return undefined;
+    const t = setTimeout(() => setCopied(false), 2200);
+    return () => clearTimeout(t);
+  }, [copied]);
+
+  useLayoutEffect(() => {
+    const mm = gsap.matchMedia(ref);
+    mm.add(MOTION_OK, () => {
+      gsap.fromTo('.silk-wrap', { clipPath: 'inset(22% 12% 0% 12%)' }, { clipPath: 'inset(0% 0% 0% 0%)', ease: 'none', scrollTrigger: { trigger: ref.current, start: 'top bottom', end: 'top 15%', scrub: true } });
+    });
+    return () => mm.revert();
+  }, []);
+
+  const copy = async () => {
+    try { await navigator.clipboard.writeText(EMAIL); setCopied(true); } catch { window.location.href = MAILTO_URL; }
+  };
+
   return (
-    <>
-      <section id="contact" className="section-shell" aria-labelledby="contact-heading">
-        <div className="section-inner">
-          <motion.div
-            className="contact-panel"
-            initial={{ opacity: 0, y: 18 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: 0.45 }}
-          >
-            <div>
-              <div className="section-kicker">05 // Direct Uplink</div>
-              <h2 id="contact-heading" className="section-title" style={{ marginBottom: 14 }}>
-                Let&apos;s build something practical.
-              </h2>
-              <p className="about-body" style={{ maxWidth: '50ch' }}>
-                Open to internships, collaborative software/AI builds, and engineering projects.
-                Reach me directly in Gmail, open a local mail client via mailto, or inspect my
-                resume PDF and GitHub profile.
-              </p>
+    <section id="contact" ref={ref} className="contact" data-section data-silk={dye} aria-labelledby="contact-heading">
+      <div className="silk-wrap"><Silk dye={dye} /></div>
+      <div className="contact-body">
+        <Headline id="contact-heading" lines={['Let’s build', 'something', 'practical']} />
+        <p className="contact-lead">I’m open to internships, software and AI collaborations, and engineering projects.</p>
 
-              <div style={{ marginTop: 20 }} className="mono-label">
-                DIRECT ADDRESS //{' '}
-                <a
-                  href={`mailto:${EMAIL}`}
-                  style={{ color: '#B6FF3B', textDecoration: 'underline' }}
-                >
-                  {EMAIL}
-                </a>
-              </div>
-            </div>
-
-            <div className="contact-buttons" aria-label="Contact and resume actions">
-              <a
-                href={GMAIL_COMPOSE_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-primary"
-              >
-                <Mail size={18} aria-hidden="true" />
-                <span>Email me</span>
-              </a>
-
-              <a
-                href={`mailto:${EMAIL}`}
-                className="btn-ghost"
-                aria-label="Email me using default mail client fallback"
-              >
-                <Mail size={16} aria-hidden="true" />
-                <span>Mailto fallback</span>
-              </a>
-
-              <a
-                href={RESUME_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-secondary"
-              >
-                <FileText size={18} aria-hidden="true" />
-                <span>View resume</span>
-              </a>
-
-              <a
-                href={RESUME_URL}
-                download="Alshadh-Resume.pdf"
-                className="btn-secondary"
-              >
-                <Download size={18} aria-hidden="true" />
-                <span>Download resume</span>
-              </a>
-
-              <a
-                href={GITHUB_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-ghost"
-              >
-                <Github size={18} aria-hidden="true" />
-                <span>GitHub</span>
-                <ExternalLink size={14} aria-hidden="true" />
-              </a>
-            </div>
-          </motion.div>
+        <div className="email-line">
+          <a href={MAILTO_URL}>{EMAIL}</a>
+          <button type="button" onClick={copy} aria-label="Copy email address">
+            <AnimatePresence mode="wait" initial={false}>
+              <motion.span key={copied ? 'y' : 'n'} initial={{ scale: 0.4, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.4, opacity: 0 }} transition={{ duration: 0.16 }}>
+                {copied ? <Check size={22} aria-hidden="true" /> : <Copy size={22} aria-hidden="true" />}
+              </motion.span>
+            </AnimatePresence>
+          </button>
+          <span className="copied" role="status">{copied ? 'Copied' : ''}</span>
         </div>
-      </section>
 
-      <footer className="site-footer">
-        <span>ALSHADH // CSE (IOT) · JAIN UNIVERSITY, BENGALURU</span>
-        <span>OBSIDIAN TELEMETRY · BUILT WITH REACT, VITE &amp; FRAMER MOTION</span>
+        <div className="contact-actions">
+          <Magnetic href={GMAIL_URL} target="_blank" rel="noopener noreferrer" className="btn solid">Write in Gmail <ArrowUpRight size={19} aria-hidden="true" /></Magnetic>
+          <Magnetic href={RESUME_URL} target="_blank" rel="noopener noreferrer">View résumé</Magnetic>
+          <Magnetic href={RESUME_URL} download={RESUME_NAME}>Download résumé <Download size={18} aria-hidden="true" /></Magnetic>
+          <Magnetic href={GITHUB_URL} target="_blank" rel="noopener noreferrer">GitHub <ArrowUpRight size={19} aria-hidden="true" /></Magnetic>
+        </div>
+      </div>
+      <footer className="foot">
+        <span>Alshadh, Bengaluru</span>
+        <a href="#top">Back to top</a>
       </footer>
-    </>
+    </section>
   );
 }

@@ -1,127 +1,75 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import { Cpu, Globe2, Layers } from 'lucide-react';
+import React, { useLayoutEffect, useRef } from 'react';
+import { gsap, MOTION_OK } from '../lib/motion';
 
-const SPOKEN_LANGUAGES = [
-  { name: 'English', proficiency: 'Speak · Write · Read' },
-  { name: 'Malayalam', proficiency: 'Speak · Write · Read' },
-  { name: 'Tamil', proficiency: 'Speak · Write · Read' },
-  { name: 'Hindi', proficiency: 'Speak · Write · Read' },
+const STATEMENT =
+  'I’m Alshadh, a computer science student specialising in IoT. I build web tools, machine learning pipelines and real-time systems, and I care that they feel good to use.';
+
+const TRACKS = [
+  { title: 'Full-stack applications', desc: 'React, Next.js, TypeScript, Node.js, Express, MongoDB, Prisma and Supabase.' },
+  { title: 'Applied ML and vision', desc: 'PyTorch, FastAPI, YOLOv8, OpenCV, scikit-learn and the Gemini API.' },
+  { title: 'IoT and graph systems', desc: 'Connected telemetry pipelines, Socket.IO streams, Prim and Kruskal, and NetworkX.' },
 ];
 
-const FOCUS_TRACKS = [
-  {
-    icon: Layers,
-    code: '01 // WEB',
-    title: 'Full-Stack Applications',
-    desc: 'React, Next.js, TypeScript, Node.js, Express, MongoDB, Prisma & Supabase.',
-  },
-  {
-    icon: Cpu,
-    code: '02 // AI + ML',
-    title: 'Applied ML & Vision',
-    desc: 'PyTorch, FastAPI, YOLOv8, OpenCV, scikit-learn & Gemini API workflows.',
-  },
-  {
-    icon: Globe2,
-    code: '03 // CSE-IOT',
-    title: 'IoT & Graph Systems',
-    desc: 'Connected telemetry pipelines, Socket.IO streams, Prim/Kruskal & NetworkX.',
-  },
+const LANGUAGES = [
+  { name: 'English', native: 'English', lang: 'en' },
+  { name: 'Malayalam', native: 'മലയാളം', lang: 'ml' },
+  { name: 'Tamil', native: 'தமிழ்', lang: 'ta' },
+  { name: 'Hindi', native: 'हिन्दी', lang: 'hi' },
 ];
 
 export default function About() {
+  const ref = useRef(null);
+  useLayoutEffect(() => {
+    const mm = gsap.matchMedia(ref);
+    mm.add(MOTION_OK, () => {
+      gsap.fromTo('.word', { opacity: 0.18 }, {
+        opacity: 1, stagger: 0.1, ease: 'none',
+        scrollTrigger: { trigger: '.statement', start: 'top 82%', end: 'bottom 52%', scrub: 0.4 },
+      });
+      gsap.utils.toArray('.track').forEach((t) => {
+        gsap.from(t.querySelector('.track-line'), { scaleX: 0, duration: 1.3, ease: 'expo.out', scrollTrigger: { trigger: t, start: 'top 88%' } });
+        gsap.from(t.querySelectorAll('.rise > *'), { yPercent: 115, duration: 1, stagger: 0.09, ease: 'expo.out', scrollTrigger: { trigger: t, start: 'top 88%' } });
+      });
+      gsap.utils.toArray('.tongue').forEach((t, i) => {
+        gsap.from(t, { xPercent: i % 2 ? -16 : 16, ease: 'none', scrollTrigger: { trigger: t, start: 'top bottom', end: 'top 58%', scrub: 0.6 } });
+      });
+    });
+    return () => mm.revert();
+  }, []);
+
   return (
-    <section id="about" className="section-shell" aria-labelledby="about-heading">
-      <div className="section-inner">
-        <motion.div
-          className="section-header"
-          initial={{ opacity: 0, y: 18 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.25 }}
-          transition={{ duration: 0.45 }}
-        >
-          <div>
-            <div className="section-kicker">01 // Operator Profile</div>
-            <h2 id="about-heading" className="section-title">
-              Engineering practical systems across Web, AI/ML &amp; IoT.
-            </h2>
+    <section id="about" ref={ref} className="section about" data-section aria-labelledby="about-heading">
+      <h2 id="about-heading" className="sr-only">About</h2>
+      <p className="statement" aria-label={STATEMENT}>
+        {STATEMENT.split(' ').map((w, i) => <span key={i} className="word" aria-hidden="true">{w} </span>)}
+      </p>
+
+      <p className="about-more">
+        My work spans interactive platforms like CareerOS AI and SkinGuard AI, real-time computer vision monitoring,
+        minimum-spanning-tree routing dashboards, graph-based recommendation engines, and hackathon team systems such as Avishkar.
+      </p>
+
+      <div className="tracks">
+        {TRACKS.map((t) => (
+          <div key={t.title} className="track">
+            <span className="track-line" aria-hidden="true" />
+            <h3 className="rise"><span>{t.title}</span></h3>
+            <p className="rise"><span>{t.desc}</span></p>
           </div>
-          <p className="section-subtitle">
-            Computer Science &amp; Engineering (IoT) undergraduate at Jain University, Bengaluru.
-          </p>
-        </motion.div>
+        ))}
+      </div>
 
-        <div className="about-grid">
-          <motion.div
-            className="card-panel about-copy"
-            initial={{ opacity: 0, y: 18 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: 0.45 }}
-          >
-            <span className="mono-label">IDENTITY // BENGALURU, INDIA</span>
-            <p className="about-lead">
-              I am Alshadh, a CSE (IoT) student at Jain University building full-stack web tools,
-              machine-learning pipelines, and telemetry-driven systems with clean dark interfaces.
-            </p>
-            <p className="about-body">
-              My work spans interactive platforms like CareerOS AI and SkinGuard AI, real-time
-              computer-vision monitoring, minimum-spanning-tree routing dashboards, graph-based
-              recommendation engines, and hackathon team systems such as Avishkar.
-            </p>
-
-            <div className="focus-pills">
-              {FOCUS_TRACKS.map((track) => {
-                const Icon = track.icon;
-                return (
-                  <div key={track.code} className="focus-cell">
-                    <span className="mono-label" style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                      <Icon size={14} color="#B6FF3B" aria-hidden="true" />
-                      {track.code}
-                    </span>
-                    <h3 className="focus-cell-title">{track.title}</h3>
-                    <p className="focus-cell-desc">{track.desc}</p>
-                  </div>
-                );
-              })}
-            </div>
-          </motion.div>
-
-          <motion.aside
-            className="card-panel"
-            initial={{ opacity: 0, y: 18 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: 0.45, delay: 0.08 }}
-            aria-label="Spoken languages"
-          >
-            <span className="mono-label">COMMUNICATION // LANGUAGES KNOWN</span>
-            <h3
-              style={{
-                margin: '10px 0 6px',
-                fontFamily: "var(--font-display, 'Space Grotesk', sans-serif)",
-                fontSize: '1.35rem',
-                color: '#F3F5F7',
-              }}
-            >
-              Multilingual Collaboration
-            </h3>
-            <p className="about-body" style={{ fontSize: '0.9rem' }}>
-              Languages listed on my academic and engineering resume for team collaboration and
-              client communication.
-            </p>
-
-            <div className="languages-list">
-              {SPOKEN_LANGUAGES.map((lang) => (
-                <div key={lang.name} className="spoken-lang-row">
-                  <span className="spoken-lang-name">{lang.name}</span>
-                  <span className="spoken-lang-modes">{lang.proficiency}</span>
-                </div>
-              ))}
-            </div>
-          </motion.aside>
-        </div>
+      <div className="tongues">
+        <h3>I speak, write and read four languages.</h3>
+        <p>Useful for team collaboration and client communication.</p>
+        <ul>
+          {LANGUAGES.map((l) => (
+            <li key={l.name} className="tongue">
+              <span lang={l.lang} className="tongue-native" aria-hidden={l.lang === 'en' ? undefined : true}>{l.native}</span>
+              {l.lang !== 'en' && <span className="tongue-name">{l.name}</span>}
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

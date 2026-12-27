@@ -1,120 +1,67 @@
-import React, { useEffect, useState } from 'react';
+import React, { useRef, useState } from 'react';
+import { motion, useMotionValueEvent, useScroll } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
+import { EASE } from '../lib/motion';
 
 const NAV_ITEMS = [
   { id: 'about', label: 'About' },
   { id: 'projects', label: 'Projects' },
-  { id: 'telemetry', label: 'Telemetry' },
+  { id: 'telemetry', label: 'Activity' },
   { id: 'skills', label: 'Skills' },
   { id: 'contact', label: 'Contact' },
 ];
 
-export default function Navbar() {
-  const [activeId, setActiveId] = useState('about');
-  const [mobileOpen, setMobileOpen] = useState(false);
+export default function Navbar({ active }) {
+  const [hidden, setHidden] = useState(false);
+  const [open, setOpen] = useState(false);
+  const dialog = useRef(null);
+  const { scrollY, scrollYProgress } = useScroll();
 
-  useEffect(() => {
-    const sections = NAV_ITEMS.map((item) => document.getElementById(item.id)).filter(Boolean);
-    if (!sections.length) return undefined;
+  // Steps aside while reading down, returns on the way back up.
+  useMotionValueEvent(scrollY, 'change', (y) => {
+    const before = scrollY.getPrevious() ?? 0;
+    if (Math.abs(y - before) < 4) return;
+    setHidden(y > before && y > 160);
+  });
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-        if (visible.length > 0) {
-          setActiveId(visible[0].target.id);
-        }
-      },
-      {
-        rootMargin: '-25% 0px -55% 0px',
-        threshold: [0.05, 0.25, 0.5],
-      }
-    );
-
-    sections.forEach((sec) => observer.observe(sec));
-    return () => observer.disconnect();
-  }, []);
-
-  useEffect(() => {
-    if (!mobileOpen) return undefined;
-    const onKeyDown = (e) => {
-      if (e.key === 'Escape') setMobileOpen(false);
-    };
-    window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
-  }, [mobileOpen]);
-
-  const handleNavClick = (id) => {
-    setActiveId(id);
-    setMobileOpen(false);
-  };
+  const show = () => { dialog.current.showModal(); setOpen(true); };
+  const hide = () => dialog.current.close();
 
   return (
     <>
-      <header className="top-nav">
-        <a
-          href="#top"
-          className="brand-pill"
-          aria-label="Alshadh Portfolio Top"
-          onClick={() => setMobileOpen(false)}
-        >
-          <span className="status-dot" aria-hidden="true" />
-          <span>ALSHADH // CSE-IOT · JAIN UNIVERSITY</span>
-        </a>
-
-        <nav className="nav-links" aria-label="Primary sections">
-          {NAV_ITEMS.map((item) => {
-            const isActive = activeId === item.id;
-            return (
-              <a
-                key={item.id}
-                href={`#${item.id}`}
-                className={isActive ? 'active' : undefined}
-                aria-current={isActive ? 'location' : undefined}
-                onClick={() => handleNavClick(item.id)}
-              >
-                {item.label}
-              </a>
-            );
-          })}
+      <motion.header
+        className={`nav${active === 'top' ? ' over-silk' : ''}`}
+        animate={{ y: hidden ? '-110%' : '0%' }}
+        transition={{ duration: 0.45, ease: EASE }}
+        onFocusCapture={() => setHidden(false)}
+      >
+        <a href="#top" className="nav-name">Alshadh</a>
+        <nav className="nav-links" aria-label="Sections">
+          {NAV_ITEMS.map(({ id, label }) => (
+            <a key={id} href={`#${id}`} aria-current={active === id ? 'location' : undefined}>
+              {label}
+              {active === id && <motion.span className="nav-thread" layoutId="nav-thread" transition={{ type: 'spring', stiffness: 380, damping: 32 }} />}
+            </a>
+          ))}
         </nav>
-
-        <button
-          type="button"
-          className="mobile-menu-btn"
-          aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-          aria-expanded={mobileOpen}
-          aria-controls="mobile-nav-drawer"
-          onClick={() => setMobileOpen((prev) => !prev)}
-        >
-          {mobileOpen ? <X size={20} /> : <Menu size={20} />}
+        <button type="button" className="nav-toggle" aria-label="Open menu" aria-expanded={open} aria-controls="menu" onClick={show}>
+          <Menu size={24} aria-hidden="true" />
         </button>
-      </header>
+        <motion.span className="nav-progress" style={{ scaleX: scrollYProgress }} aria-hidden="true" />
+      </motion.header>
 
-      {mobileOpen && (
-        <nav
-          id="mobile-nav-drawer"
-          className="mobile-drawer"
-          aria-label="Mobile sections"
-        >
-          {NAV_ITEMS.map((item) => {
-            const isActive = activeId === item.id;
-            return (
-              <a
-                key={item.id}
-                href={`#${item.id}`}
-                className={`mobile-drawer-link${isActive ? ' active' : ''}`}
-                aria-current={isActive ? 'location' : undefined}
-                onClick={() => handleNavClick(item.id)}
-              >
-                <span>{item.label}</span>
-                <span>→</span>
-              </a>
-            );
-          })}
+      <dialog id="menu" ref={dialog} className="menu" aria-label="Menu" onClose={() => setOpen(false)}>
+        <button type="button" className="nav-toggle" aria-label="Close menu" onClick={hide}>
+          <X size={26} aria-hidden="true" />
+        </button>
+        <nav aria-label="Sections">
+          {NAV_ITEMS.map(({ id, label }, i) => (
+            <span key={id} className="menu-mask">
+              <a href={`#${id}`} style={{ '--i': i }} aria-current={active === id ? 'location' : undefined} onClick={hide}>{label}</a>
+            </span>
+          ))}
         </nav>
-      )}
+      </dialog>
     </>
   );
 }

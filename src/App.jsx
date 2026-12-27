@@ -1,5 +1,7 @@
-import React, { useEffect, useState } from 'react';
+import React, { memo, useEffect, useState } from 'react';
 import { MotionConfig } from 'framer-motion';
+import { useActiveSection, useSmoothScroll } from './lib/motion';
+import { SILKS } from './lib/silks';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -8,9 +10,32 @@ import Telemetry from './components/Telemetry';
 import Skills from './components/Skills';
 import Contact from './components/Contact';
 
+const SECTION_SILK = { about: 'rose-light', projects: 'violet', telemetry: 'blue-light', skills: 'green' };
+
+// The page re-renders whenever a new section takes over the colour; these only need to when their data changes.
+const [AboutM, ProjectsM, TelemetryM, SkillsM] = [About, Projects, Telemetry, Skills].map((c) => memo(c));
+
 export default function App() {
   const [githubData, setGithubData] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [dye, setDye] = useState('red');
+  const active = useActiveSection();
+  useSmoothScroll();
+
+  // Links such as /#projects need the sections to exist before they can land.
+  useEffect(() => {
+    if (loading || !window.location.hash) return;
+    document.getElementById(window.location.hash.slice(1))?.scrollIntoView();
+  }, [loading]);
+
+  // Dye the page to match whichever section is in view. The visitor's chosen
+  // silk opens the page and comes back for the finale.
+  useEffect(() => {
+    const cloth = SECTION_SILK[active] ?? dye;
+    document.documentElement.dataset.silk = cloth;
+    const [name, light] = cloth.split('-');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', SILKS[name][light ? 'mist' : 'deep']);
+  }, [active, dye]);
 
   useEffect(() => {
     let active = true;
@@ -71,7 +96,7 @@ export default function App() {
                     forks: r.forks_count || 0,
                     primaryLanguage: r.language || null,
                     languages: r.language
-                      ? [{ name: r.language, color: '#B6FF3B', bytes: 0 }]
+                      ? [{ name: r.language, color: '#A3779D', bytes: 0 }]
                       : [],
                     topics: r.topics || [],
                     defaultBranch: r.default_branch || 'main',
@@ -108,14 +133,16 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <Navbar />
+      <a className="skip" href="#main-content">Skip to content</a>
+      <div className="backdrop" aria-hidden="true" />
+      <Navbar active={active} />
       <main id="main-content">
-        <Hero totals={githubData?.totals} />
-        <About />
-        <Projects githubData={githubData} loading={loading} />
-        <Telemetry githubData={githubData} />
-        <Skills githubData={githubData} />
-        <Contact />
+        <Hero dye={dye} onDye={setDye} />
+        <AboutM />
+        <ProjectsM githubData={githubData} loading={loading} />
+        <TelemetryM githubData={githubData} />
+        <SkillsM githubData={githubData} />
+        <Contact dye={dye} />
       </main>
     </MotionConfig>
   );
