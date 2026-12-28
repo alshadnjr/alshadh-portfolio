@@ -2,11 +2,11 @@ import React, { useLayoutEffect, useRef } from 'react';
 import { gsap, MOTION_OK } from '../lib/motion';
 
 const STATEMENT =
-  'I’m Alshadh, a computer science student specialising in IoT. I build web tools, machine learning pipelines and real-time systems, and I care that they feel good to use.';
+  'I’m Alshadh, a computer science student specialising in IoT. I build tools for AI apps, full-stack products and real-time systems, and I care that they feel good to use.';
 
 const TRACKS = [
-  { title: 'Full-stack applications', desc: 'React, Next.js, TypeScript, Node.js, Express, MongoDB, Prisma and Supabase.' },
-  { title: 'Applied ML and vision', desc: 'PyTorch, FastAPI, YOLOv8, OpenCV, scikit-learn and the Gemini API.' },
+  { title: 'AI engineering and ML', desc: 'LLM apps, RAG, MCP, the Gemini API, PyTorch, FastAPI, YOLOv8, OpenCV and scikit-learn.' },
+  { title: 'Full-stack applications', desc: 'React, Next.js, TypeScript, Node.js, Express, MongoDB, PostgreSQL, Prisma and Supabase.' },
   { title: 'IoT and graph systems', desc: 'Connected telemetry pipelines, Socket.IO streams, Prim and Kruskal, and NetworkX.' },
 ];
 
@@ -45,8 +45,9 @@ export default function About() {
       </p>
 
       <p className="about-more">
-        My work spans interactive platforms like CareerOS AI and SkinGuard AI, real-time computer vision monitoring,
-        minimum-spanning-tree routing dashboards, graph-based recommendation engines, and hackathon team systems such as Avishkar.
+        My AI work makes apps easier to debug and safer to use: LLM Bug Hunt, Agent Undo, Replaylab AI and PII Shield.
+        I also build platforms like CareerOS AI and SkinGuard AI, real-time computer vision monitoring, routing dashboards,
+        graph-based recommendation engines, and hackathon team systems such as Avishkar.
       </p>
 
       <div className="tracks">

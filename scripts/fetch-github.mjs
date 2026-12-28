@@ -51,10 +51,19 @@ const KNOWN_TOOL_MAP = {
   jspdf: 'jsPDF',
 };
 
+// Names too short or too common to search for in requirements.txt, so only matched as npm packages.
+const NPM_TOOL_MAP = {
+  ...KNOWN_TOOL_MAP,
+  three: 'Three.js',
+  pg: 'PostgreSQL',
+  '@modelcontextprotocol/sdk': 'MCP',
+};
+
 const MANIFEST_PATHS = [
   'package.json',
   'client/package.json',
   'server/package.json',
+  'site/package.json',
   'ml-service/requirements.txt',
   'server/requirements.txt',
   'requirements.txt',
@@ -112,7 +121,7 @@ async function fetchRepoConfirmedTools(owner, repoName) {
         const pkg = JSON.parse(decoded);
         const deps = { ...pkg.dependencies, ...pkg.devDependencies };
         for (const dep of Object.keys(deps)) {
-          if (KNOWN_TOOL_MAP[dep]) found.add(KNOWN_TOOL_MAP[dep]);
+          if (NPM_TOOL_MAP[dep]) found.add(NPM_TOOL_MAP[dep]);
         }
       } catch {
         // Ignore malformed manifest

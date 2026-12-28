@@ -45,8 +45,8 @@ export default function Hero({ dye, onDye }) {
       <div className="hero-copy">
         <div className="hero-intro">
           <p className="hero-lead">
-            <span className="rise"><span>I build full-stack apps,</span></span>
-            <span className="rise"><span>machine learning tools</span></span>
+            <span className="rise"><span>I build AI tools,</span></span>
+            <span className="rise"><span>full-stack apps</span></span>
             <span className="rise"><span>and connected systems.</span></span>
           </p>
           <p className="hero-where rise"><span>Computer science (IoT) student at Jain University, Bengaluru. Open to internships.</span></p>
