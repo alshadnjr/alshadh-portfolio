@@ -80,6 +80,28 @@ const FABRICS = {
       {range(20, (i) => <path key={i} stroke={i % 5 === 2 ? b : a} d={`M-60 ${i * 24 - 40}${range(20, (k) => `l30 ${k % 2 ? -30 : 30}`).join('')}`} />)}
     </Sheet>
   ),
+  // Neat rows of thread, with one that has come loose and gets pulled straight.
+  snag: ({ a, b }) => (
+    <>
+      <Sheet depth="p2" loop="snag-rows" stroke={b} strokeWidth="4">{range(27, (i) => i !== 13 && <path key={i} strokeDasharray="34 6" d={`M${-120 - (i * 17) % 40} ${i * 14 - 32}H520`} />)}</Sheet>
+      <Sheet depth="p1" stroke={a} strokeWidth="7" strokeLinecap="round"><path className="snag-loose" vectorEffect="non-scaling-stroke" d="M-120 150H172C198 150 184 76 210 76S226 224 248 224S240 150 266 150H520" /></Sheet>
+    </>
+  ),
+  // Each seam is sewn, unpicked back the way it came, then sewn again.
+  stitch: ({ a, b, bg }) => (
+    <Sheet depth="p1">
+      {range(13, (i) => {
+        const y = i * 28 - 18;
+        return (
+          <g key={i}>
+            <path d={`M${i % 2 * 16 - 80} ${y}H480`} stroke={a} strokeWidth="8" strokeLinecap="round" strokeDasharray="18 16" />
+            <rect className="unpick" style={{ animationDelay: `${-i * 0.45}s` }} x="500" y={y - 6} width="600" height="12" fill={bg} />
+            <path d={`M-80 ${y + 14}H480`} stroke={b} strokeWidth="1.8" strokeDasharray="3 7" />
+          </g>
+        );
+      })}
+    </Sheet>
+  ),
 };
 
 export default React.memo(function Pattern({ kind, ...colours }) {

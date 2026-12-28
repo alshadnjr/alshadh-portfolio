@@ -298,6 +298,9 @@ h3 { text-wrap: balance; font: 700 clamp(1.5rem, 2.3vw, 2.2rem)/1.12 var(--displ
   .twill-1 { animation: slide-x 7s linear infinite; --by: 40; }
   .twill-2 { animation: slide-x 9s linear infinite; --by: -24; }
   .chevron { animation: slide-y 16s linear infinite; --by: -120; }
+  .snag-rows { animation: sway 6s ease-in-out infinite alternate; }
+  .snag-loose { transform-origin: 0 150px; animation: snag 8s cubic-bezier(0.5, 0, 0.2, 1) infinite; }
+  .unpick { animation: unpick 9s cubic-bezier(0.6, 0, 0.3, 1) infinite; }
   .card:not(.on) .pattern * { animation: none; }
 
 
@@ -315,5 +318,8 @@ h3 { text-wrap: balance; font: 700 clamp(1.5rem, 2.3vw, 2.2rem)/1.12 var(--displ
 @keyframes slide-x { to { transform: translateX(calc(var(--by) * var(--u))); } }
 @keyframes slide-y { to { transform: translateY(calc(var(--by) * var(--u))); } }
 @keyframes pleat { 50% { transform: scaleX(0.34) skewY(5deg); } }
+@keyframes sway { from { transform: translateX(calc(-14 * var(--u))); } to { transform: translateX(calc(14 * var(--u))); } }
+@keyframes snag { 0%, 30%, 100% { transform: scaleY(1); } 46%, 78% { transform: scaleY(0); } }
+@keyframes unpick { 0%, 12%, 88%, 100% { transform: translateX(0); } 44%, 56% { transform: translateX(-600px); } }
 @keyframes spin { to { transform: rotate(360deg); } }
 @keyframes rise { from { transform: translateY(110%); } }
