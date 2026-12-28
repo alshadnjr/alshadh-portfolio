@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:51:39.597Z",
+  "generatedAt": "2026-12-28T09:51:30.304Z",
   "profile": {
     "login": "alshadnjr",
     "name": "Alshadh",
@@ -7,16 +7,16 @@
     "url": "https://github.com/alshadnjr"
   },
   "totals": {
-    "publicRepos": 14,
+    "publicRepos": 16,
     "privateRepos": 0,
-    "totalContributions": 320,
-    "commitContributions": 257,
-    "pullRequestContributions": 33,
-    "repositoryContributions": 14,
+    "totalContributions": 390,
+    "commitContributions": 314,
+    "pullRequestContributions": 44,
+    "repositoryContributions": 16,
     "restrictedContributionsCount": 0
   },
   "contributionCalendar": {
-    "totalContributions": 320,
+    "totalContributions": 390,
     "weeks": [
       [
         {
@@ -1835,7 +1835,7 @@
         {
           "date": "2026-12-06",
           "count": 18,
-          "level": "SECOND_QUARTILE"
+          "level": "FIRST_QUARTILE"
         },
         {
           "date": "2026-12-07",
@@ -1882,12 +1882,12 @@
         {
           "date": "2026-12-15",
           "count": 38,
-          "level": "FOURTH_QUARTILE"
+          "level": "SECOND_QUARTILE"
         },
         {
           "date": "2026-12-16",
           "count": 40,
-          "level": "FOURTH_QUARTILE"
+          "level": "SECOND_QUARTILE"
         },
         {
           "date": "2026-12-17",
@@ -1897,12 +1897,12 @@
         {
           "date": "2026-12-18",
           "count": 44,
-          "level": "FOURTH_QUARTILE"
+          "level": "SECOND_QUARTILE"
         },
         {
           "date": "2026-12-19",
           "count": 32,
-          "level": "THIRD_QUARTILE"
+          "level": "SECOND_QUARTILE"
         }
       ],
       [
@@ -1919,7 +1919,7 @@
         {
           "date": "2026-12-22",
           "count": 26,
-          "level": "THIRD_QUARTILE"
+          "level": "FIRST_QUARTILE"
         },
         {
           "date": "2026-12-23",
@@ -1939,14 +1939,19 @@
         {
           "date": "2026-12-26",
           "count": 47,
-          "level": "FOURTH_QUARTILE"
+          "level": "SECOND_QUARTILE"
         }
       ],
       [
         {
           "date": "2026-12-27",
-          "count": 48,
+          "count": 105,
           "level": "FOURTH_QUARTILE"
+        },
+        {
+          "date": "2026-12-28",
+          "count": 13,
+          "level": "FIRST_QUARTILE"
         }
       ]
     ]
@@ -1955,37 +1960,37 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 3049039,
-      "percentage": 53.7
+      "bytes": 3160551,
+      "percentage": 50.2
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 1263270,
-      "percentage": 22.2
+      "bytes": 1545107,
+      "percentage": 24.6
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 985307,
-      "percentage": 17.4
+      "bytes": 1158578,
+      "percentage": 18.4
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 204461,
-      "percentage": 3.6
+      "bytes": 246927,
+      "percentage": 3.9
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 153342,
-      "percentage": 2.7
+      "bytes": 156498,
+      "percentage": 2.5
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "bytes": 11724,
+      "bytes": 12109,
       "percentage": 0.2
     },
     {
@@ -1997,7 +2002,7 @@
     {
       "name": "Dockerfile",
       "color": "#384d54",
-      "bytes": 3352,
+      "bytes": 3368,
       "percentage": 0.1
     },
     {
@@ -2020,9 +2025,11 @@
     "Express",
     "FastAPI",
     "Framer Motion",
+    "MCP",
     "Mongoose",
     "NetworkX",
     "Next.js",
+    "PostgreSQL",
     "Prisma",
     "PyTorch",
     "React",
@@ -2032,6 +2039,7 @@
     "Stripe",
     "Supabase",
     "Tailwind CSS",
+    "Three.js",
     "TorchVision",
     "Vite",
     "Zod",
@@ -2049,7 +2057,7 @@
       "homepageUrl": "https://alshadh-portfolio.vercel.app",
       "createdAt": "2026-12-14T21:23:17Z",
       "updatedAt": "2026-12-27T07:33:55Z",
-      "pushedAt": "2026-12-27T07:38:11Z",
+      "pushedAt": "2026-12-28T08:36:45Z",
       "isFork": false,
       "stars": 0,
       "forks": 0,
@@ -2058,23 +2066,23 @@
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "bytes": 110969
+          "bytes": 113180
         },
         {
           "name": "CSS",
           "color": "#663399",
-          "bytes": 23292
+          "bytes": 23872
         },
         {
           "name": "HTML",
           "color": "#e34c26",
-          "bytes": 1003
+          "bytes": 985
         }
       ],
       "topics": [],
       "defaultBranch": "main",
-      "myCommits": 6,
-      "totalBranchCommits": 19,
+      "myCommits": 7,
+      "totalBranchCommits": 21,
       "confirmedTools": [
         "Framer Motion",
         "React",
@@ -2091,7 +2099,7 @@
       "homepageUrl": null,
       "createdAt": "2026-12-14T20:00:09Z",
       "updatedAt": "2026-12-27T07:24:17Z",
-      "pushedAt": "2026-12-27T07:25:13Z",
+      "pushedAt": "2026-12-28T08:31:56Z",
       "isFork": false,
       "stars": 0,
       "forks": 0,
@@ -2100,15 +2108,418 @@
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "bytes": 28026
+          "bytes": 29972
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 8,
+      "totalBranchCommits": 13,
+      "confirmedTools": [],
+      "manifestsRead": []
+    },
+    {
+      "name": "agent-undo",
+      "description": "An undo button for AI agents. See what they are about to change in Postgres or your files, approve it, and take it back.",
+      "url": "https://github.com/alshadnjr/agent-undo",
+      "homepageUrl": "https://alshadnjr.github.io/agent-undo/",
+      "createdAt": "2026-12-27T19:43:07Z",
+      "updatedAt": "2026-12-28T05:04:36Z",
+      "pushedAt": "2026-12-28T05:49:03Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 281837
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 21066
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 1895
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "ai-safety",
+        "developer-tools",
+        "human-in-the-loop",
+        "mcp",
+        "postgres",
+        "rollback",
+        "undo"
+      ],
+      "defaultBranch": "main",
+      "myCommits": 22,
+      "totalBranchCommits": 22,
+      "confirmedTools": [
+        "MCP",
+        "PostgreSQL",
+        "Zod",
+        "React",
+        "Three.js",
+        "Vite"
+      ],
+      "manifestsRead": [
+        "package.json"
+      ]
+    },
+    {
+      "name": "llm-bug-hunt",
+      "description": "Small LLM apps, broken on purpose. Find the bug, fix it, and run the tests to prove it. No API key.",
+      "url": "https://github.com/alshadnjr/llm-bug-hunt",
+      "homepageUrl": "https://alshadnjr.github.io/llm-bug-hunt/",
+      "createdAt": "2026-12-27T19:42:41Z",
+      "updatedAt": "2026-12-28T05:02:43Z",
+      "pushedAt": "2026-12-28T05:44:26Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 98911
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 75914
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 20820
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 1629
+        }
+      ],
+      "topics": [
+        "ai-engineering",
+        "debugging",
+        "interview-practice",
+        "learning",
+        "llm",
+        "prompt-engineering",
+        "python",
+        "rag"
+      ],
+      "defaultBranch": "main",
+      "myCommits": 11,
+      "totalBranchCommits": 11,
+      "confirmedTools": [
+        "React",
+        "Three.js",
+        "Vite"
+      ],
+      "manifestsRead": [
+        "site/package.json"
+      ]
+    },
+    {
+      "name": "detent-relay",
+      "description": "Car-style gear shifter to switch Gemini CLI models live",
+      "url": "https://github.com/alshadnjr/detent-relay",
+      "homepageUrl": null,
+      "createdAt": "2026-09-20T11:04:00Z",
+      "updatedAt": "2026-12-14T21:19:32Z",
+      "pushedAt": "2026-12-27T18:55:46Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 99174
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 4484
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 3815
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 371
+        }
+      ],
+      "topics": [
+        "developer-tools",
+        "electron",
+        "gemini-cli",
+        "terminal",
+        "tmux"
+      ],
+      "defaultBranch": "main",
+      "myCommits": 16,
+      "totalBranchCommits": 16,
+      "confirmedTools": [
+        "Electron",
+        "Framer Motion",
+        "React",
+        "Tailwind CSS",
+        "Vite"
+      ],
+      "manifestsRead": [
+        "package.json"
+      ]
+    },
+    {
+      "name": "Feedback_engine",
+      "description": "Improving and updating the frontend of the feedback engine",
+      "url": "https://github.com/alshadnjr/Feedback_engine",
+      "homepageUrl": null,
+      "createdAt": "2026-12-06T12:35:48Z",
+      "updatedAt": "2026-12-26T05:07:49Z",
+      "pushedAt": "2026-12-27T17:57:16Z",
+      "isFork": true,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 2171194
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 5834
+        },
+        {
+          "name": "Makefile",
+          "color": "#427819",
+          "bytes": 1804
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 94,
+      "totalBranchCommits": 170,
+      "confirmedTools": [],
+      "manifestsRead": []
+    },
+    {
+      "name": "minimum-cost-emergency-network",
+      "description": "Prim vs Kruskal MST network of 1,255 Bengaluru emergency facilities with a Streamlit dashboard (DMGT project)",
+      "url": "https://github.com/alshadnjr/minimum-cost-emergency-network",
+      "homepageUrl": null,
+      "createdAt": "2026-11-30T04:40:12Z",
+      "updatedAt": "2026-12-14T21:19:38Z",
+      "pushedAt": "2026-12-27T11:59:48Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 517829
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 133370
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 121457
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 61484
+        },
+        {
+          "name": "Batchfile",
+          "color": "#C1F12E",
+          "bytes": 2169
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 1791
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "bytes": 989
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 18,
+      "totalBranchCommits": 18,
+      "confirmedTools": [
+        "pandas",
+        "Streamlit"
+      ],
+      "manifestsRead": [
+        "requirements.txt"
+      ]
+    },
+    {
+      "name": "bipartite-resonance",
+      "description": "MelodyMap: graph-based music recommendation system (Streamlit, NetworkX)",
+      "url": "https://github.com/alshadnjr/bipartite-resonance",
+      "homepageUrl": null,
+      "createdAt": "2026-11-29T17:08:12Z",
+      "updatedAt": "2026-12-14T21:19:32Z",
+      "pushedAt": "2026-12-27T11:36:50Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 42679
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 5073
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 13,
+      "totalBranchCommits": 13,
+      "confirmedTools": [
+        "NetworkX",
+        "pandas",
+        "matplotlib",
+        "Streamlit"
+      ],
+      "manifestsRead": [
+        "requirements.txt"
+      ]
+    },
+    {
+      "name": "expense-categorizer",
+      "description": "ML-powered bank transaction expense categorizer with FastAPI, scikit-learn, and React dashboard",
+      "url": "https://github.com/alshadnjr/expense-categorizer",
+      "homepageUrl": null,
+      "createdAt": "2026-07-14T07:26:47Z",
+      "updatedAt": "2026-12-14T21:19:36Z",
+      "pushedAt": "2026-12-27T10:59:51Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 32757
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 30574
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 340
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 131
         }
       ],
       "topics": [],
       "defaultBranch": "main",
       "myCommits": 6,
-      "totalBranchCommits": 7,
-      "confirmedTools": [],
-      "manifestsRead": []
+      "totalBranchCommits": 6,
+      "confirmedTools": [
+        "Chart.js",
+        "React",
+        "Tailwind CSS",
+        "Vite",
+        "FastAPI",
+        "scikit-learn"
+      ],
+      "manifestsRead": [
+        "client/package.json",
+        "server/requirements.txt"
+      ]
+    },
+    {
+      "name": "bookflow",
+      "description": "Full-stack service booking and scheduling web app with Stripe checkout (React, Express, MongoDB)",
+      "url": "https://github.com/alshadnjr/bookflow",
+      "homepageUrl": null,
+      "createdAt": "2026-07-13T11:02:00Z",
+      "updatedAt": "2026-12-14T21:19:35Z",
+      "pushedAt": "2026-12-27T10:50:57Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 138621
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 26256
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "bytes": 399
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 116
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 10,
+      "totalBranchCommits": 10,
+      "confirmedTools": [
+        "React",
+        "Tailwind CSS",
+        "Vite",
+        "Express",
+        "Mongoose",
+        "Stripe"
+      ],
+      "manifestsRead": [
+        "package.json",
+        "client/package.json",
+        "server/package.json"
+      ]
     },
     {
       "name": "safar-mvp",
@@ -2156,299 +2567,6 @@
       ],
       "manifestsRead": [
         "package.json"
-      ]
-    },
-    {
-      "name": "Feedback_engine",
-      "description": "Improving and updating the frontend of the feedback engine",
-      "url": "https://github.com/alshadnjr/Feedback_engine",
-      "homepageUrl": null,
-      "createdAt": "2026-12-06T12:35:48Z",
-      "updatedAt": "2026-12-26T05:07:49Z",
-      "pushedAt": "2026-12-26T05:24:26Z",
-      "isFork": true,
-      "stars": 0,
-      "forks": 0,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "bytes": 2171194
-        },
-        {
-          "name": "Shell",
-          "color": "#89e051",
-          "bytes": 5834
-        },
-        {
-          "name": "Makefile",
-          "color": "#427819",
-          "bytes": 1804
-        }
-      ],
-      "topics": [],
-      "defaultBranch": "main",
-      "myCommits": 94,
-      "totalBranchCommits": 170,
-      "confirmedTools": [],
-      "manifestsRead": []
-    },
-    {
-      "name": "detent-relay",
-      "description": "Car-style gear shifter to switch Gemini CLI models live",
-      "url": "https://github.com/alshadnjr/detent-relay",
-      "homepageUrl": null,
-      "createdAt": "2026-09-20T11:04:00Z",
-      "updatedAt": "2026-12-14T21:19:32Z",
-      "pushedAt": "2026-12-26T04:39:05Z",
-      "isFork": false,
-      "stars": 0,
-      "forks": 0,
-      "primaryLanguage": "JavaScript",
-      "languages": [
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 81532
-        },
-        {
-          "name": "Shell",
-          "color": "#89e051",
-          "bytes": 4099
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 3815
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 721
-        }
-      ],
-      "topics": [
-        "developer-tools",
-        "electron",
-        "gemini-cli",
-        "terminal",
-        "tmux"
-      ],
-      "defaultBranch": "main",
-      "myCommits": 12,
-      "totalBranchCommits": 12,
-      "confirmedTools": [
-        "Framer Motion",
-        "React",
-        "Electron",
-        "Tailwind CSS",
-        "Vite"
-      ],
-      "manifestsRead": [
-        "package.json"
-      ]
-    },
-    {
-      "name": "bipartite-resonance",
-      "description": "MelodyMap: graph-based music recommendation system (Streamlit, NetworkX)",
-      "url": "https://github.com/alshadnjr/bipartite-resonance",
-      "homepageUrl": null,
-      "createdAt": "2026-11-29T17:08:12Z",
-      "updatedAt": "2026-12-14T21:19:32Z",
-      "pushedAt": "2026-12-26T04:39:01Z",
-      "isFork": false,
-      "stars": 0,
-      "forks": 0,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "bytes": 27328
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 5073
-        }
-      ],
-      "topics": [],
-      "defaultBranch": "main",
-      "myCommits": 6,
-      "totalBranchCommits": 6,
-      "confirmedTools": [
-        "NetworkX",
-        "pandas",
-        "matplotlib",
-        "Streamlit"
-      ],
-      "manifestsRead": [
-        "requirements.txt"
-      ]
-    },
-    {
-      "name": "expense-categorizer",
-      "description": "ML-powered bank transaction expense categorizer with FastAPI, scikit-learn, and React dashboard",
-      "url": "https://github.com/alshadnjr/expense-categorizer",
-      "homepageUrl": null,
-      "createdAt": "2026-07-14T07:26:47Z",
-      "updatedAt": "2026-12-14T21:19:36Z",
-      "pushedAt": "2026-12-26T04:07:05Z",
-      "isFork": false,
-      "stars": 0,
-      "forks": 0,
-      "primaryLanguage": "JavaScript",
-      "languages": [
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 19849
-        },
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "bytes": 17248
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 340
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 131
-        }
-      ],
-      "topics": [],
-      "defaultBranch": "main",
-      "myCommits": 3,
-      "totalBranchCommits": 3,
-      "confirmedTools": [
-        "React",
-        "Chart.js",
-        "Tailwind CSS",
-        "Vite",
-        "FastAPI",
-        "scikit-learn"
-      ],
-      "manifestsRead": [
-        "client/package.json",
-        "server/requirements.txt"
-      ]
-    },
-    {
-      "name": "bookflow",
-      "description": "Full-stack service booking and scheduling web app with Stripe checkout (React, Express, MongoDB)",
-      "url": "https://github.com/alshadnjr/bookflow",
-      "homepageUrl": null,
-      "createdAt": "2026-07-13T11:02:00Z",
-      "updatedAt": "2026-12-14T21:19:35Z",
-      "pushedAt": "2026-12-25T21:30:19Z",
-      "isFork": false,
-      "stars": 0,
-      "forks": 0,
-      "primaryLanguage": "JavaScript",
-      "languages": [
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 98358
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 26256
-        },
-        {
-          "name": "Dockerfile",
-          "color": "#384d54",
-          "bytes": 399
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 116
-        }
-      ],
-      "topics": [],
-      "defaultBranch": "main",
-      "myCommits": 7,
-      "totalBranchCommits": 7,
-      "confirmedTools": [
-        "React",
-        "Tailwind CSS",
-        "Vite",
-        "Express",
-        "Mongoose",
-        "Stripe"
-      ],
-      "manifestsRead": [
-        "package.json",
-        "client/package.json",
-        "server/package.json"
-      ]
-    },
-    {
-      "name": "minimum-cost-emergency-network",
-      "description": "Prim vs Kruskal MST network of 1,255 Bengaluru emergency facilities with a Streamlit dashboard (DMGT project)",
-      "url": "https://github.com/alshadnjr/minimum-cost-emergency-network",
-      "homepageUrl": null,
-      "createdAt": "2026-11-30T04:40:12Z",
-      "updatedAt": "2026-12-14T21:19:38Z",
-      "pushedAt": "2026-12-25T21:28:32Z",
-      "isFork": false,
-      "stars": 0,
-      "forks": 0,
-      "primaryLanguage": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "bytes": 510908
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 133980
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 121457
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 61484
-        },
-        {
-          "name": "Batchfile",
-          "color": "#C1F12E",
-          "bytes": 2169
-        },
-        {
-          "name": "Shell",
-          "color": "#89e051",
-          "bytes": 1791
-        },
-        {
-          "name": "Dockerfile",
-          "color": "#384d54",
-          "bytes": 973
-        }
-      ],
-      "topics": [],
-      "defaultBranch": "main",
-      "myCommits": 15,
-      "totalBranchCommits": 15,
-      "confirmedTools": [
-        "pandas",
-        "Streamlit"
-      ],
-      "manifestsRead": [
-        "requirements.txt"
       ]
     },
     {
