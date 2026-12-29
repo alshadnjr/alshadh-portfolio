@@ -7,8 +7,8 @@ import Pattern from './Patterns';
 
 const { red, rose, violet, blue, green } = SILKS;
 const FEATURED = [
-  { repo: 'replaylab-ai', name: 'Replaylab AI', desc: 'Turns a failed AI agent run into a CI test. Records each step, forks from any of them and replays the fix.', kind: 'moire', bg: red.strong, ink: red.mist, a: red.mist, b: red.deep },
-  { repo: 'pii-shield', name: 'PII Shield', desc: 'Masks emails, phone numbers, PAN and Aadhaar before a prompt reaches an AI model, then restores them.', kind: 'drape', bg: blue.mist, ink: blue.deep, a: blue.strong, b: blue.soft },
+  { repo: 'replaylab-ai', name: 'Replaylab AI', desc: 'Shows you where an AI agent went wrong, helps you fix that step, and turns the fix into a test that runs in CI.', live: 'https://alshadnjr.github.io/replaylab-ai/', kind: 'moire', bg: red.strong, ink: red.mist, a: red.mist, b: red.deep },
+  { repo: 'pii-shield', name: 'PII Shield', desc: 'Hides emails, phone numbers, PAN and Aadhaar before a prompt reaches an AI model, then puts them back in the reply.', live: 'https://alshadnjr.github.io/pii-shield/', kind: 'drape', bg: blue.mist, ink: blue.deep, a: blue.strong, b: blue.soft },
   { repo: 'safar-mvp', name: 'SAFAR', desc: 'A trip planner for India that rearranges your day when it rains. Team project for Smart India Hackathon 2026.', live: 'https://safar-mvp-ivory.vercel.app', kind: 'pleats', bg: green.deep, ink: green.mist, a: green.strong, b: green.soft },
   { repo: 'tidelint', name: 'Tidelint', desc: 'A self-hosted toolbox for cleaning, deduplicating, converting and masking CSV, Excel and JSON files.', kind: 'spool', bg: violet.strong, ink: violet.mist, a: violet.mist, b: violet.deep },
   { repo: 'llm-bug-hunt', name: 'LLM Bug Hunt', desc: 'Small AI apps, broken on purpose. Find the bug, fix it, and run the tests to prove it.', live: 'https://alshadnjr.github.io/llm-bug-hunt/', kind: 'snag', bg: violet.mist, ink: violet.deep, a: violet.strong, b: violet.soft },
