@@ -2413,10 +2413,10 @@
       ]
     },
     {
-      "name": "agent-undo",
+      "name": "undomino",
       "description": "An undo button for AI agents. See what they are about to change in Postgres or your files, approve it, and take it back.",
-      "url": "https://github.com/alshadnjr/agent-undo",
-      "homepageUrl": "https://alshadnjr.github.io/agent-undo/",
+      "url": "https://github.com/alshadnjr/undomino",
+      "homepageUrl": "https://alshadnjr.github.io/undomino/",
       "createdAt": "2026-12-27T19:43:07Z",
       "updatedAt": "2026-12-28T05:04:36Z",
       "pushedAt": "2026-12-28T05:49:03Z",
