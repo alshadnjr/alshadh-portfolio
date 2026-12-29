@@ -102,6 +102,44 @@ const FABRICS = {
       })}
     </Sheet>
   ),
+  // The same cloth twice, before and after. One thread doesn't match.
+  pair: ({ a, b }) => (
+    <Sheet depth="p1">
+      {[20, 150, 280].map((y, row) => (
+        <g key={y}>
+          {range(28, (i) => {
+            const h = 52 + 32 * Math.sin(i * 0.62) + 20 * Math.sin(i * 1.7), odd = i === 15;
+            return <rect key={i} className={odd && row === 2 ? 'odd' : undefined} x={i * 20 - 80} y={y - h} width="10" height={h} fill={odd ? a : b} />;
+          })}
+          <path d={`M-80 ${y + 5}H480`} stroke={a} strokeWidth="2.4" strokeDasharray="4 5" />
+        </g>
+      ))}
+    </Sheet>
+  ),
+  // Two sets of warp threads trade places while the shuttle runs between them.
+  loom: ({ a, b, bg }) => {
+    const warp = (x0, y) => range(28, (i) => <g key={i}><path d={`M${i * 20 + x0 - 80} -80V380`} stroke={b} strokeWidth="3" /><circle cx={i * 20 + x0 - 80} cy={y} r="4.5" fill={b} /></g>);
+    return (
+      <>
+        <Sheet depth="p1" stroke={a} strokeWidth="5">{range(18, (i) => <path key={i} d={`M-80 ${204 + i * 9}H480`} />)}</Sheet>
+        <Sheet depth="p1" loop="loom-1">{warp(5, 62)}</Sheet>
+        <Sheet depth="p1" loop="shuttle"><path d="M140 146Q160 126 204 126T268 146Q248 166 204 166T140 146z" fill={a} /><rect x="176" y="138" width="56" height="16" rx="8" fill={bg} /></Sheet>
+        <Sheet depth="p1" loop="loom-2">{warp(15, 82)}</Sheet>
+      </>
+    );
+  },
+  // Conductive thread sewn like a wiring diagram, with current running through it.
+  circuit: ({ a, b }) => {
+    const live = ['M-80 60H90V120H200V60H480', 'M-80 220H60V170H150V220H260V110H330V170H480'];
+    const quiet = ['M200 60V-60', 'M260 220V360', 'M330 110V-60', 'M90 120V360', 'M330 170V360', 'M-80 10H40V-60', 'M-80 280H150V360', 'M400 -60V10H480', 'M290 360V270H480'];
+    return (
+      <Sheet depth="p1" strokeWidth="6" strokeLinejoin="round">
+        {[...quiet, ...live].map((d) => <path key={d} d={d} stroke={b} />)}
+        {live.map((d) => <path key={d} className="current" d={d} stroke={a} strokeLinecap="round" strokeDasharray="38 92" />)}
+        {[[90, 120], [200, 60], [260, 220], [330, 110], [330, 170]].map(([x, y]) => <circle key={`${x}-${y}`} cx={x} cy={y} r="9" fill={a} />)}
+      </Sheet>
+    );
+  },
 };
 
 export default React.memo(function Pattern({ kind, ...colours }) {

@@ -56,6 +56,7 @@ const NPM_TOOL_MAP = {
   ...KNOWN_TOOL_MAP,
   three: 'Three.js',
   pg: 'PostgreSQL',
+  mqtt: 'MQTT',
   '@modelcontextprotocol/sdk': 'MCP',
 };
 

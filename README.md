@@ -7,7 +7,7 @@ My personal portfolio, designed around moving silk. The cloth on the opening scr
 ## What's inside
 
 - **Silk hero:** a WebGL shader with hand-drawn ALSHADH lettering that stitches itself on.
-- **Project gallery:** nine cards, each with its own abstract fabric. It slides sideways as you scroll on desktop and swipes on touch screens.
+- **Project gallery:** twelve cards, each with its own abstract fabric. It slides sideways as you scroll on desktop and swipes on touch screens.
 - **Project index:** every public repository, with search, language filters and details.
 - **GitHub activity:** contributions, commits and languages, refreshed once a day.
 - **Phones and accessibility:** touch versions of the animations, keyboard navigation, and a complete still version for visitors who prefer reduced motion.
@@ -42,6 +42,9 @@ Vercel deploys every push to `main`. Once a day, [a GitHub Action](./.github/wor
 
 ## Projects
 
+- [paritylens](https://github.com/alshadnjr/paritylens): Runs the old and new version of your Python on the same inputs, then shows the simplest one where they differ. Live: https://alshadnjr.github.io/paritylens/
+- [living-factory](https://github.com/alshadnjr/living-factory): A 3D factory you can ask what's wrong. Tells a failing machine from a broken sensor, and shows the readings that prove it. Live: https://alshadnjr.github.io/living-factory/
+- [live-schematic](https://github.com/alshadnjr/live-schematic): Switches an old electrical drawing on. Press its buttons, see where the power goes, and find the broken part. Live: https://alshadnjr.github.io/live-schematic/
 - [llm-bug-hunt](https://github.com/alshadnjr/llm-bug-hunt): Small LLM apps, broken on purpose. Find the bug, fix it, and run the tests to prove it. Live: https://alshadnjr.github.io/llm-bug-hunt/
 - [agent-undo](https://github.com/alshadnjr/agent-undo): An undo button for AI agents. See what they are about to change in Postgres or your files, approve it, and take it back. Live: https://alshadnjr.github.io/agent-undo/
 - [minimum-cost-emergency-network](https://github.com/alshadnjr/minimum-cost-emergency-network): Prim vs Kruskal Minimum Spanning Tree (MST) network modeling 1,255 Bengaluru emergency facilities with a Streamlit dashboard and Flask API.
