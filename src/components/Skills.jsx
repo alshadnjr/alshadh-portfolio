@@ -70,6 +70,7 @@ const SKILL_GROUPS = [
     tools: [
       'IoT architecture',
       'Sensor telemetry',
+      'MQTT',
       'WebSockets',
       'Network routing',
       'REST API design',
