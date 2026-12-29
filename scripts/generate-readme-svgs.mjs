@@ -108,9 +108,7 @@ function repoDescription(repo) {
     );
   }
   if (repo.name === 'skinguard-ai') {
-    return repo.description && repo.description !== 'SkinGuard AI'
-      ? repo.description
-      : 'Full-stack wound-healing monitor and skin-lesion screening prototype (React, Express, FastAPI, PyTorch).';
+    return 'Class project that connects a React app, an API and an image model. Not a health tool: the model is barely trained.';
   }
   return repo.description || 'Public GitHub repository.';
 }

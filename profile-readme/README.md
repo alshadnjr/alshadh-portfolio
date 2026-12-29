@@ -41,7 +41,7 @@
 
   <br />
 
-  <a href="https://github.com/alshadnjr/skinguard-ai"><img src="./assets/repo-skinguard-ai.svg" alt="skinguard-ai: Full-stack wound-healing monitor and skin-lesion screening prototype (React, Express, FastAPI, PyTorch)." width="402" /></a>
+  <a href="https://github.com/alshadnjr/skinguard-ai"><img src="./assets/repo-skinguard-ai.svg" alt="skinguard-ai: Class project that connects a React app, an API and an image model. Not a health tool: the model is barely trained." width="402" /></a>
   &nbsp;
   <a href="https://github.com/alshadnjr/bipartite-resonance"><img src="./assets/repo-bipartite-resonance.svg" alt="bipartite-resonance · MelodyMap: Graph-based music recommendation system built with Python, NetworkX, Pandas, Matplotlib, and Streamlit using weighted Jaccard similarity." width="402" /></a>
 

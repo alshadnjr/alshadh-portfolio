@@ -47,7 +47,7 @@ export default function About() {
       <p className="about-more">
         My AI work makes apps easier to debug and safer to use: LLM Bug Hunt, Agent Undo, Replaylab AI and PII Shield.
         ParityLens shows what a code change really does, and Living Factory and Live Schematic bring machines and wiring drawings to life.
-        I also build platforms like CareerOS AI and SkinGuard AI, real-time computer vision monitoring, routing dashboards,
+        I also build platforms like CareerOS AI, real-time computer vision monitoring, routing dashboards,
         graph-based recommendation engines, and hackathon team systems such as Avishkar.
       </p>
 

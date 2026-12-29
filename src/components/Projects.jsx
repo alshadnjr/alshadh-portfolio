@@ -14,6 +14,8 @@ const REPO_ALIAS = {
 };
 
 const REPO_DESCRIPTION_OVERRIDES = {
+  'skinguard-ai':
+    'Class project that connects a React app, an API and an image model. Not a health tool: the model is barely trained.',
   'minimum-cost-emergency-network':
     'Prim vs Kruskal Minimum Spanning Tree (MST) network modeling 1,255 Bengaluru emergency facilities with a Streamlit dashboard and Flask API.',
   bookflow:
@@ -74,13 +76,6 @@ function getRepoSummaryCopy(repo) {
     return (
       repo.description ||
       'Internship-hunting platform tracking roles across NVIDIA and top AI/tech companies with AI matching and Kanban tracking.'
-    );
-  }
-  if (repo.name === 'skinguard-ai') {
-    return (
-      repo.description && repo.description !== 'SkinGuard AI'
-        ? repo.description
-        : 'Full-stack smart wound-healing monitor and skin-lesion screening prototype combining React, Express/MongoDB, and FastAPI PyTorch.'
     );
   }
   if (repo.name === 'alshadnjr') {
