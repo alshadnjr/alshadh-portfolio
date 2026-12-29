@@ -140,6 +140,7 @@ h3 { text-wrap: balance; font: 700 clamp(1.5rem, 2.3vw, 2.2rem)/1.12 var(--displ
 .sheet { --u: max(0.25cqw, 0.3334cqh); position: absolute; inset: 0; display: grid; place-content: center; }
 .sheet svg { width: calc(400 * var(--u)); height: calc(300 * var(--u)); overflow: visible; }
 .card.on .sheet svg { will-change: transform; }
+.belt { transform-origin: 200px 150px; transform: scaleX(0.42); }
 .odd { transform-box: fill-box; transform-origin: bottom; transform: scaleY(0.26); }
 .p1 { transform: translate(calc(var(--px, 0) * 1px), calc(var(--py, 0) * 1px)); }
 .p2 { transform: translate(calc(var(--px, 0) * -0.7px), calc(var(--py, 0) * -0.7px)); }
@@ -307,6 +308,8 @@ h3 { text-wrap: balance; font: 700 clamp(1.5rem, 2.3vw, 2.2rem)/1.12 var(--displ
   .loom-2 { animation-delay: -3.5s; }
   .shuttle { animation: shuttle 7s cubic-bezier(0.6, 0, 0.4, 1) infinite; }
   .current { animation: current 4s linear infinite; }
+  .cinch { animation: cinch 7s cubic-bezier(0.5, 0, 0.2, 1) infinite; }
+  .belt { animation: belt 7s cubic-bezier(0.5, 0, 0.2, 1) infinite; }
   .card:not(.on) .pattern * { animation: none; }
 
 
@@ -331,5 +334,7 @@ h3 { text-wrap: balance; font: 700 clamp(1.5rem, 2.3vw, 2.2rem)/1.12 var(--displ
 @keyframes loom { 0%, 20% { transform: translateY(calc(-10 * var(--u))); } 80%, 100% { transform: translateY(calc(10 * var(--u))); } }
 @keyframes shuttle { 0%, 100% { transform: translateX(calc(-350 * var(--u))); } 50% { transform: translateX(calc(340 * var(--u))); } }
 @keyframes current { from { stroke-dashoffset: 130; } to { stroke-dashoffset: 0; } }
+@keyframes cinch { 0%, 8%, 94%, 100% { transform: scaleX(0.172); } 20%, 32% { transform: scaleX(0.586); } 44%, 82% { transform: scaleX(1); } }
+@keyframes belt { 0%, 8%, 94%, 100% { transform: scaleX(0.9); } 20%, 32% { transform: scaleX(0.66); } 44%, 82% { transform: scaleX(0.42); } }
 @keyframes spin { to { transform: rotate(360deg); } }
 @keyframes rise { from { transform: translateY(110%); } }

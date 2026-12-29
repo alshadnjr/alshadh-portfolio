@@ -7,7 +7,7 @@ My personal portfolio, designed around moving silk. The cloth on the opening scr
 ## What's inside
 
 - **Silk hero:** a WebGL shader with hand-drawn ALSHADH lettering that stitches itself on.
-- **Project gallery:** twelve cards, each with its own abstract fabric. It slides sideways as you scroll on desktop and swipes on touch screens.
+- **Project gallery:** thirteen cards, each with its own abstract fabric. It slides sideways as you scroll on desktop and swipes on touch screens.
 - **Project index:** every public repository, with search, language filters and details.
 - **GitHub activity:** contributions, commits and languages, refreshed once a day.
 - **Phones and accessibility:** touch versions of the animations, keyboard navigation, and a complete still version for visitors who prefer reduced motion.
@@ -42,6 +42,7 @@ Vercel deploys every push to `main`. Once a day, [a GitHub Action](./.github/wor
 
 ## Projects
 
+- [ram-diet](https://github.com/alshadnjr/ram-diet): Finds how little memory a Docker app really needs, by giving it less until your own test breaks. Live: https://alshadnjr.github.io/ram-diet/
 - [paritylens](https://github.com/alshadnjr/paritylens): Runs the old and new version of your Python on the same inputs, then shows the simplest one where they differ. Live: https://alshadnjr.github.io/paritylens/
 - [living-factory](https://github.com/alshadnjr/living-factory): A 3D factory you can ask what's wrong. Tells a failing machine from a broken sensor, and shows the readings that prove it. Live: https://alshadnjr.github.io/living-factory/
 - [live-schematic](https://github.com/alshadnjr/live-schematic): Switches an old electrical drawing on. Press its buttons, see where the power goes, and find the broken part. Live: https://alshadnjr.github.io/live-schematic/

@@ -140,6 +140,16 @@ const FABRICS = {
       </Sheet>
     );
   },
+  // A bundle of threads with a belt round it that tightens, one notch at a time.
+  cinch: ({ a, b }) => (
+    <Sheet depth="p1" strokeWidth="5">
+      {range(35, (i) => {
+        const x = 200 + (i - 17) * 17, m = 200 + (i - 17) * 7.14;
+        return <path key={i} className="cinch" style={{ transformOrigin: `${x}px 150px` }} stroke={i % 4 === 1 ? a : b} vectorEffect="non-scaling-stroke" d={`M${x} -60C${x} 70 ${m} 60 ${m} 150S${x} 230 ${x} 360`} />;
+      })}
+      <rect className="belt" x="-100" y="136" width="600" height="28" fill={a} />
+    </Sheet>
+  ),
 };
 
 export default React.memo(function Pattern({ kind, ...colours }) {
