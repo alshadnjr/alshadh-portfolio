@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T09:51:30.304Z",
+  "generatedAt": "2026-12-29T09:39:47.981Z",
   "profile": {
     "login": "alshadnjr",
     "name": "Alshadh",
@@ -7,16 +7,16 @@
     "url": "https://github.com/alshadnjr"
   },
   "totals": {
-    "publicRepos": 16,
+    "publicRepos": 19,
     "privateRepos": 0,
-    "totalContributions": 390,
-    "commitContributions": 314,
-    "pullRequestContributions": 44,
-    "repositoryContributions": 16,
+    "totalContributions": 474,
+    "commitContributions": 385,
+    "pullRequestContributions": 54,
+    "repositoryContributions": 19,
     "restrictedContributionsCount": 0
   },
   "contributionCalendar": {
-    "totalContributions": 390,
+    "totalContributions": 474,
     "weeks": [
       [
         {
@@ -1886,7 +1886,7 @@
         },
         {
           "date": "2026-12-16",
-          "count": 40,
+          "count": 42,
           "level": "SECOND_QUARTILE"
         },
         {
@@ -1950,8 +1950,13 @@
         },
         {
           "date": "2026-12-28",
-          "count": 13,
-          "level": "FIRST_QUARTILE"
+          "count": 60,
+          "level": "THIRD_QUARTILE"
+        },
+        {
+          "date": "2026-12-29",
+          "count": 35,
+          "level": "SECOND_QUARTILE"
         }
       ]
     ]
@@ -1960,32 +1965,32 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 3160551,
-      "percentage": 50.2
+      "bytes": 3278233,
+      "percentage": 45.6
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 1545107,
-      "percentage": 24.6
+      "bytes": 2116325,
+      "percentage": 29.4
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 1158578,
-      "percentage": 18.4
+      "bytes": 1263982,
+      "percentage": 17.6
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 246927,
-      "percentage": 3.9
+      "bytes": 319214,
+      "percentage": 4.4
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 156498,
-      "percentage": 2.5
+      "bytes": 195003,
+      "percentage": 2.7
     },
     {
       "name": "Shell",
@@ -2003,7 +2008,7 @@
       "name": "Dockerfile",
       "color": "#384d54",
       "bytes": 3368,
-      "percentage": 0.1
+      "percentage": 0
     },
     {
       "name": "Batchfile",
@@ -2026,6 +2031,7 @@
     "FastAPI",
     "Framer Motion",
     "MCP",
+    "MQTT",
     "Mongoose",
     "NetworkX",
     "Next.js",
@@ -2051,41 +2057,142 @@
   ],
   "publicRepos": [
     {
-      "name": "alshadh-portfolio",
-      "description": "My portfolio: an interactive silk-inspired site built with React, WebGL, GSAP and Framer Motion",
-      "url": "https://github.com/alshadnjr/alshadh-portfolio",
-      "homepageUrl": "https://alshadh-portfolio.vercel.app",
-      "createdAt": "2026-12-14T21:23:17Z",
-      "updatedAt": "2026-12-27T07:33:55Z",
-      "pushedAt": "2026-12-28T08:36:45Z",
+      "name": "pii-shield",
+      "description": "Privacy proxy that detects and masks personal data before prompts reach AI models",
+      "url": "https://github.com/alshadnjr/pii-shield",
+      "homepageUrl": "https://alshadnjr.github.io/pii-shield/",
+      "createdAt": "2026-12-16T15:30:57Z",
+      "updatedAt": "2026-12-28T18:43:49Z",
+      "pushedAt": "2026-12-29T09:32:19Z",
       "isFork": false,
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "primaryLanguage": "JavaScript",
       "languages": [
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "bytes": 113180
+          "bytes": 216350
         },
         {
           "name": "CSS",
           "color": "#663399",
-          "bytes": 23872
+          "bytes": 12022
         },
         {
           "name": "HTML",
           "color": "#e34c26",
-          "bytes": 985
+          "bytes": 528
         }
       ],
       "topics": [],
       "defaultBranch": "main",
-      "myCommits": 7,
-      "totalBranchCommits": 21,
+      "myCommits": 42,
+      "totalBranchCommits": 42,
       "confirmedTools": [
-        "Framer Motion",
+        "Express"
+      ],
+      "manifestsRead": [
+        "package.json"
+      ]
+    },
+    {
+      "name": "replaylab-ai",
+      "description": "Turn a failed agent run into a CI test. Local-first time-travel debugger, OpenAI-compatible proxy, and regression suite for AI agents.",
+      "url": "https://github.com/alshadnjr/replaylab-ai",
+      "homepageUrl": null,
+      "createdAt": "2026-12-14T22:02:33Z",
+      "updatedAt": "2026-12-28T16:29:08Z",
+      "pushedAt": "2026-12-29T09:32:13Z",
+      "isFork": false,
+      "stars": 1,
+      "forks": 0,
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 493155
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 4064
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 3003
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 1320
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "debugging",
+        "llm",
+        "observability",
+        "openai",
+        "testing",
+        "typescript"
+      ],
+      "defaultBranch": "main",
+      "myCommits": 40,
+      "totalBranchCommits": 40,
+      "confirmedTools": [
+        "Express",
+        "Zod"
+      ],
+      "manifestsRead": [
+        "package.json",
+        "server/package.json"
+      ]
+    },
+    {
+      "name": "safar-mvp",
+      "description": "SAFAR: AI tourism trip-planner (Smart India Hackathon 2026 MVP)",
+      "url": "https://github.com/alshadnjr/safar-mvp",
+      "homepageUrl": "https://safar-mvp-ivory.vercel.app",
+      "createdAt": "2026-11-29T16:50:35Z",
+      "updatedAt": "2026-12-26T21:22:37Z",
+      "pushedAt": "2026-12-29T07:55:52Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 383212
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 55288
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 692
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 499
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 49,
+      "totalBranchCommits": 50,
+      "confirmedTools": [
+        "Express",
         "React",
+        "Zod",
         "Vite"
       ],
       "manifestsRead": [
@@ -2099,7 +2206,7 @@
       "homepageUrl": null,
       "createdAt": "2026-12-14T20:00:09Z",
       "updatedAt": "2026-12-27T07:24:17Z",
-      "pushedAt": "2026-12-28T08:31:56Z",
+      "pushedAt": "2026-12-29T03:41:20Z",
       "isFork": false,
       "stars": 0,
       "forks": 0,
@@ -2108,15 +2215,202 @@
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "bytes": 29972
+          "bytes": 34009
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 9,
+      "totalBranchCommits": 17,
+      "confirmedTools": [],
+      "manifestsRead": []
+    },
+    {
+      "name": "alshadh-portfolio",
+      "description": "My portfolio: an interactive silk-inspired site built with React, WebGL, GSAP and Framer Motion",
+      "url": "https://github.com/alshadnjr/alshadh-portfolio",
+      "homepageUrl": "https://alshadh-portfolio.vercel.app",
+      "createdAt": "2026-12-14T21:23:17Z",
+      "updatedAt": "2026-12-27T07:33:55Z",
+      "pushedAt": "2026-12-29T02:45:02Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 116489
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 24709
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 985
         }
       ],
       "topics": [],
       "defaultBranch": "main",
       "myCommits": 8,
+      "totalBranchCommits": 23,
+      "confirmedTools": [
+        "Framer Motion",
+        "React",
+        "Vite"
+      ],
+      "manifestsRead": [
+        "package.json"
+      ]
+    },
+    {
+      "name": "living-factory",
+      "description": "",
+      "url": "https://github.com/alshadnjr/living-factory",
+      "homepageUrl": null,
+      "createdAt": "2026-12-28T18:19:40Z",
+      "updatedAt": "2026-12-28T19:13:27Z",
+      "pushedAt": "2026-12-29T01:44:09Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 155417
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 22889
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 10770
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 432
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 13,
       "totalBranchCommits": 13,
-      "confirmedTools": [],
-      "manifestsRead": []
+      "confirmedTools": [
+        "MQTT",
+        "Three.js",
+        "Vite"
+      ],
+      "manifestsRead": [
+        "package.json"
+      ]
+    },
+    {
+      "name": "paritylens",
+      "description": "See what a code change really does. Runs the old and new Python side by side and shows the simplest input where they differ.",
+      "url": "https://github.com/alshadnjr/paritylens",
+      "homepageUrl": null,
+      "createdAt": "2026-12-28T18:19:03Z",
+      "updatedAt": "2026-12-28T18:36:37Z",
+      "pushedAt": "2026-12-29T01:12:49Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 117682
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 46919
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 23147
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 13315
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 335
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 12,
+      "totalBranchCommits": 12,
+      "confirmedTools": [
+        "Vite"
+      ],
+      "manifestsRead": [
+        "site/package.json",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "name": "live-schematic",
+      "description": "",
+      "url": "https://github.com/alshadnjr/live-schematic",
+      "homepageUrl": null,
+      "createdAt": "2026-12-28T18:19:16Z",
+      "updatedAt": "2026-12-28T20:20:55Z",
+      "pushedAt": "2026-12-29T01:11:25Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 263805
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 24328
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 13776
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 435
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 11,
+      "totalBranchCommits": 11,
+      "confirmedTools": [
+        "Sharp",
+        "Three.js",
+        "Vite"
+      ],
+      "manifestsRead": [
+        "package.json"
+      ]
     },
     {
       "name": "agent-undo",
@@ -2522,54 +2816,6 @@
       ]
     },
     {
-      "name": "safar-mvp",
-      "description": "SAFAR: AI tourism trip-planner (Smart India Hackathon 2026 MVP)",
-      "url": "https://github.com/alshadnjr/safar-mvp",
-      "homepageUrl": "https://safar-mvp-ivory.vercel.app",
-      "createdAt": "2026-11-29T16:50:35Z",
-      "updatedAt": "2026-12-26T21:22:37Z",
-      "pushedAt": "2026-12-27T05:53:26Z",
-      "isFork": false,
-      "stars": 0,
-      "forks": 0,
-      "primaryLanguage": "TypeScript",
-      "languages": [
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "bytes": 374602
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 55288
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 692
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 485
-        }
-      ],
-      "topics": [],
-      "defaultBranch": "main",
-      "myCommits": 48,
-      "totalBranchCommits": 48,
-      "confirmedTools": [
-        "Express",
-        "React",
-        "Zod",
-        "Vite"
-      ],
-      "manifestsRead": [
-        "package.json"
-      ]
-    },
-    {
       "name": "tidelint",
       "description": "Self-hosted data toolbox for cleaning, deduplicating, validating, converting, and masking CSV, Excel, and JSON files.",
       "url": "https://github.com/alshadnjr/tidelint",
@@ -2614,101 +2860,6 @@
       "totalBranchCommits": 10,
       "confirmedTools": [],
       "manifestsRead": []
-    },
-    {
-      "name": "pii-shield",
-      "description": "Privacy proxy that detects and masks personal data before prompts reach AI models",
-      "url": "https://github.com/alshadnjr/pii-shield",
-      "homepageUrl": null,
-      "createdAt": "2026-12-16T15:30:57Z",
-      "updatedAt": "2026-12-22T06:20:00Z",
-      "pushedAt": "2026-12-16T17:10:39Z",
-      "isFork": false,
-      "stars": 1,
-      "forks": 0,
-      "primaryLanguage": "JavaScript",
-      "languages": [
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 122550
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 11006
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 308
-        }
-      ],
-      "topics": [],
-      "defaultBranch": "main",
-      "myCommits": 23,
-      "totalBranchCommits": 23,
-      "confirmedTools": [
-        "Express"
-      ],
-      "manifestsRead": [
-        "package.json"
-      ]
-    },
-    {
-      "name": "replaylab-ai",
-      "description": "Turn a failed agent run into a CI test. Local-first time-travel debugger, OpenAI-compatible proxy, and regression suite for AI agents.",
-      "url": "https://github.com/alshadnjr/replaylab-ai",
-      "homepageUrl": null,
-      "createdAt": "2026-12-14T22:02:33Z",
-      "updatedAt": "2026-12-18T10:24:20Z",
-      "pushedAt": "2026-12-15T20:41:41Z",
-      "isFork": false,
-      "stars": 1,
-      "forks": 0,
-      "primaryLanguage": "TypeScript",
-      "languages": [
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "bytes": 396688
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 2933
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 1022
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 896
-        }
-      ],
-      "topics": [
-        "ai-agents",
-        "debugging",
-        "llm",
-        "observability",
-        "openai",
-        "testing",
-        "typescript"
-      ],
-      "defaultBranch": "main",
-      "myCommits": 29,
-      "totalBranchCommits": 29,
-      "confirmedTools": [
-        "Express",
-        "Zod"
-      ],
-      "manifestsRead": [
-        "package.json",
-        "server/package.json"
-      ]
     },
     {
       "name": "skinguard-ai",
