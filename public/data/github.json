@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T09:39:47.981Z",
+  "generatedAt": "2026-12-30T09:23:16.865Z",
   "profile": {
     "login": "alshadnjr",
     "name": "Alshadh",
@@ -7,16 +7,16 @@
     "url": "https://github.com/alshadnjr"
   },
   "totals": {
-    "publicRepos": 19,
+    "publicRepos": 20,
     "privateRepos": 0,
-    "totalContributions": 474,
-    "commitContributions": 385,
-    "pullRequestContributions": 54,
-    "repositoryContributions": 19,
+    "totalContributions": 516,
+    "commitContributions": 421,
+    "pullRequestContributions": 59,
+    "repositoryContributions": 20,
     "restrictedContributionsCount": 0
   },
   "contributionCalendar": {
-    "totalContributions": 474,
+    "totalContributions": 516,
     "weeks": [
       [
         {
@@ -1945,18 +1945,23 @@
       [
         {
           "date": "2026-12-27",
-          "count": 105,
+          "count": 107,
           "level": "FOURTH_QUARTILE"
         },
         {
           "date": "2026-12-28",
-          "count": 60,
+          "count": 61,
           "level": "THIRD_QUARTILE"
         },
         {
           "date": "2026-12-29",
-          "count": 35,
-          "level": "SECOND_QUARTILE"
+          "count": 71,
+          "level": "THIRD_QUARTILE"
+        },
+        {
+          "date": "2026-12-30",
+          "count": 3,
+          "level": "FIRST_QUARTILE"
         }
       ]
     ]
@@ -1965,32 +1970,32 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 3278233,
-      "percentage": 45.6
+      "bytes": 3220674,
+      "percentage": 43.6
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 2116325,
-      "percentage": 29.4
+      "bytes": 2198796,
+      "percentage": 29.7
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 1263982,
-      "percentage": 17.6
+      "bytes": 1389700,
+      "percentage": 18.8
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 319214,
-      "percentage": 4.4
+      "bytes": 356971,
+      "percentage": 4.8
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 195003,
-      "percentage": 2.7
+      "bytes": 205113,
+      "percentage": 2.8
     },
     {
       "name": "Shell",
@@ -2057,27 +2062,53 @@
   ],
   "publicRepos": [
     {
-      "name": "pii-shield",
-      "description": "Privacy proxy that detects and masks personal data before prompts reach AI models",
-      "url": "https://github.com/alshadnjr/pii-shield",
-      "homepageUrl": "https://alshadnjr.github.io/pii-shield/",
-      "createdAt": "2026-12-16T15:30:57Z",
-      "updatedAt": "2026-12-28T18:43:49Z",
-      "pushedAt": "2026-12-29T09:32:19Z",
+      "name": "alshadnjr",
+      "description": "GitHub profile README",
+      "url": "https://github.com/alshadnjr/alshadnjr",
+      "homepageUrl": null,
+      "createdAt": "2026-12-14T20:00:09Z",
+      "updatedAt": "2026-12-27T07:24:17Z",
+      "pushedAt": "2026-12-30T06:13:28Z",
       "isFork": false,
-      "stars": 1,
+      "stars": 0,
       "forks": 0,
       "primaryLanguage": "JavaScript",
       "languages": [
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "bytes": 216350
+          "bytes": 34202
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 14,
+      "totalBranchCommits": 27,
+      "confirmedTools": [],
+      "manifestsRead": []
+    },
+    {
+      "name": "pii-shield",
+      "description": "Privacy proxy that detects and masks personal data before prompts reach AI models",
+      "url": "https://github.com/alshadnjr/pii-shield",
+      "homepageUrl": "https://alshadnjr.github.io/pii-shield/",
+      "createdAt": "2026-12-16T15:30:57Z",
+      "updatedAt": "2026-12-29T20:21:24Z",
+      "pushedAt": "2026-12-30T05:34:33Z",
+      "isFork": false,
+      "stars": 2,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 295923
         },
         {
           "name": "CSS",
           "color": "#663399",
-          "bytes": 12022
+          "bytes": 20502
         },
         {
           "name": "HTML",
@@ -2087,10 +2118,233 @@
       ],
       "topics": [],
       "defaultBranch": "main",
-      "myCommits": 42,
-      "totalBranchCommits": 42,
+      "myCommits": 51,
+      "totalBranchCommits": 51,
       "confirmedTools": [
         "Express"
+      ],
+      "manifestsRead": [
+        "package.json"
+      ]
+    },
+    {
+      "name": "alshadh-portfolio",
+      "description": "My portfolio: an interactive silk-inspired site built with React, WebGL, GSAP and Framer Motion",
+      "url": "https://github.com/alshadnjr/alshadh-portfolio",
+      "homepageUrl": "https://alshadh-portfolio.vercel.app",
+      "createdAt": "2026-12-14T21:23:17Z",
+      "updatedAt": "2026-12-27T07:33:55Z",
+      "pushedAt": "2026-12-29T17:53:06Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 117185
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 25202
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 985
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 14,
+      "totalBranchCommits": 30,
+      "confirmedTools": [
+        "Framer Motion",
+        "React",
+        "Vite"
+      ],
+      "manifestsRead": [
+        "package.json"
+      ]
+    },
+    {
+      "name": "ram-diet",
+      "description": "Find how little memory your Docker app really needs, by giving it less until it breaks.",
+      "url": "https://github.com/alshadnjr/ram-diet",
+      "homepageUrl": "https://alshadnjr.github.io/ram-diet/",
+      "createdAt": "2026-12-29T15:28:17Z",
+      "updatedAt": "2026-12-29T17:55:58Z",
+      "pushedAt": "2026-12-29T17:47:22Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 45662
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 43487
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 20850
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 10098
+        }
+      ],
+      "topics": [
+        "cli",
+        "containers",
+        "cost-optimization",
+        "docker",
+        "finops",
+        "memory",
+        "nodejs",
+        "oom",
+        "performance-testing",
+        "rightsizing"
+      ],
+      "defaultBranch": "main",
+      "myCommits": 9,
+      "totalBranchCommits": 9,
+      "confirmedTools": [
+        "Three.js",
+        "Vite"
+      ],
+      "manifestsRead": [
+        "package.json"
+      ]
+    },
+    {
+      "name": "skinguard-ai",
+      "description": "SkinGuard AI",
+      "url": "https://github.com/alshadnjr/skinguard-ai",
+      "homepageUrl": null,
+      "createdAt": "2026-11-29T16:58:22Z",
+      "updatedAt": "2026-12-01T11:05:24Z",
+      "pushedAt": "2026-12-29T13:16:50Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 384950
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 144485
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 8089
+        },
+        {
+          "name": "Jupyter Notebook",
+          "color": "#DA5B0B",
+          "bytes": 4349
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "bytes": 1032
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 787
+        }
+      ],
+      "topics": [],
+      "defaultBranch": "main",
+      "myCommits": 3,
+      "totalBranchCommits": 3,
+      "confirmedTools": [
+        "jsPDF",
+        "React",
+        "Vite",
+        "Cloudinary",
+        "Express",
+        "Mongoose",
+        "Sharp",
+        "Zod",
+        "FastAPI",
+        "PyTorch",
+        "TorchVision",
+        "pandas",
+        "scikit-learn",
+        "matplotlib"
+      ],
+      "manifestsRead": [
+        "client/package.json",
+        "server/package.json",
+        "ml-service/requirements.txt"
+      ]
+    },
+    {
+      "name": "undomino",
+      "description": "An undo button for AI agents. See what they are about to change in Postgres or your files, approve it, and take it back.",
+      "url": "https://github.com/alshadnjr/undomino",
+      "homepageUrl": "https://alshadnjr.github.io/undomino/",
+      "createdAt": "2026-12-27T19:43:07Z",
+      "updatedAt": "2026-12-29T13:11:10Z",
+      "pushedAt": "2026-12-29T13:10:39Z",
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 281514
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 21066
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 1881
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "ai-safety",
+        "developer-tools",
+        "human-in-the-loop",
+        "mcp",
+        "postgres",
+        "rollback",
+        "undo"
+      ],
+      "defaultBranch": "main",
+      "myCommits": 23,
+      "totalBranchCommits": 23,
+      "confirmedTools": [
+        "MCP",
+        "PostgreSQL",
+        "Zod",
+        "React",
+        "Three.js",
+        "Vite"
       ],
       "manifestsRead": [
         "package.json"
@@ -2100,9 +2354,9 @@
       "name": "replaylab-ai",
       "description": "Turn a failed agent run into a CI test. Local-first time-travel debugger, OpenAI-compatible proxy, and regression suite for AI agents.",
       "url": "https://github.com/alshadnjr/replaylab-ai",
-      "homepageUrl": null,
+      "homepageUrl": "https://alshadnjr.github.io/replaylab-ai/",
       "createdAt": "2026-12-14T22:02:33Z",
-      "updatedAt": "2026-12-28T16:29:08Z",
+      "updatedAt": "2026-12-29T09:43:14Z",
       "pushedAt": "2026-12-29T09:32:13Z",
       "isFork": false,
       "stars": 1,
@@ -2112,22 +2366,22 @@
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "bytes": 493155
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 4064
+          "bytes": 530287
         },
         {
           "name": "CSS",
           "color": "#663399",
-          "bytes": 3003
+          "bytes": 10937
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 3959
         },
         {
           "name": "HTML",
           "color": "#e34c26",
-          "bytes": 1320
+          "bytes": 1347
         }
       ],
       "topics": [
@@ -2193,74 +2447,6 @@
         "Express",
         "React",
         "Zod",
-        "Vite"
-      ],
-      "manifestsRead": [
-        "package.json"
-      ]
-    },
-    {
-      "name": "alshadnjr",
-      "description": "GitHub profile README",
-      "url": "https://github.com/alshadnjr/alshadnjr",
-      "homepageUrl": null,
-      "createdAt": "2026-12-14T20:00:09Z",
-      "updatedAt": "2026-12-27T07:24:17Z",
-      "pushedAt": "2026-12-29T03:41:20Z",
-      "isFork": false,
-      "stars": 0,
-      "forks": 0,
-      "primaryLanguage": "JavaScript",
-      "languages": [
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 34009
-        }
-      ],
-      "topics": [],
-      "defaultBranch": "main",
-      "myCommits": 9,
-      "totalBranchCommits": 17,
-      "confirmedTools": [],
-      "manifestsRead": []
-    },
-    {
-      "name": "alshadh-portfolio",
-      "description": "My portfolio: an interactive silk-inspired site built with React, WebGL, GSAP and Framer Motion",
-      "url": "https://github.com/alshadnjr/alshadh-portfolio",
-      "homepageUrl": "https://alshadh-portfolio.vercel.app",
-      "createdAt": "2026-12-14T21:23:17Z",
-      "updatedAt": "2026-12-27T07:33:55Z",
-      "pushedAt": "2026-12-29T02:45:02Z",
-      "isFork": false,
-      "stars": 0,
-      "forks": 0,
-      "primaryLanguage": "JavaScript",
-      "languages": [
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 116489
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 24709
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 985
-        }
-      ],
-      "topics": [],
-      "defaultBranch": "main",
-      "myCommits": 8,
-      "totalBranchCommits": 23,
-      "confirmedTools": [
-        "Framer Motion",
-        "React",
         "Vite"
       ],
       "manifestsRead": [
@@ -2405,60 +2591,6 @@
       "totalBranchCommits": 11,
       "confirmedTools": [
         "Sharp",
-        "Three.js",
-        "Vite"
-      ],
-      "manifestsRead": [
-        "package.json"
-      ]
-    },
-    {
-      "name": "undomino",
-      "description": "An undo button for AI agents. See what they are about to change in Postgres or your files, approve it, and take it back.",
-      "url": "https://github.com/alshadnjr/undomino",
-      "homepageUrl": "https://alshadnjr.github.io/undomino/",
-      "createdAt": "2026-12-27T19:43:07Z",
-      "updatedAt": "2026-12-28T05:04:36Z",
-      "pushedAt": "2026-12-28T05:49:03Z",
-      "isFork": false,
-      "stars": 0,
-      "forks": 0,
-      "primaryLanguage": "TypeScript",
-      "languages": [
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "bytes": 281837
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 21066
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 1895
-        }
-      ],
-      "topics": [
-        "ai-agents",
-        "ai-safety",
-        "developer-tools",
-        "human-in-the-loop",
-        "mcp",
-        "postgres",
-        "rollback",
-        "undo"
-      ],
-      "defaultBranch": "main",
-      "myCommits": 22,
-      "totalBranchCommits": 22,
-      "confirmedTools": [
-        "MCP",
-        "PostgreSQL",
-        "Zod",
-        "React",
         "Three.js",
         "Vite"
       ],
@@ -2860,76 +2992,6 @@
       "totalBranchCommits": 10,
       "confirmedTools": [],
       "manifestsRead": []
-    },
-    {
-      "name": "skinguard-ai",
-      "description": "SkinGuard AI",
-      "url": "https://github.com/alshadnjr/skinguard-ai",
-      "homepageUrl": null,
-      "createdAt": "2026-11-29T16:58:22Z",
-      "updatedAt": "2026-12-01T11:05:24Z",
-      "pushedAt": "2026-12-08T19:05:35Z",
-      "isFork": false,
-      "stars": 0,
-      "forks": 0,
-      "primaryLanguage": "JavaScript",
-      "languages": [
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 383076
-        },
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "bytes": 202044
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 8089
-        },
-        {
-          "name": "Jupyter Notebook",
-          "color": "#DA5B0B",
-          "bytes": 4349
-        },
-        {
-          "name": "Dockerfile",
-          "color": "#384d54",
-          "bytes": 1032
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 788
-        }
-      ],
-      "topics": [],
-      "defaultBranch": "main",
-      "myCommits": 2,
-      "totalBranchCommits": 2,
-      "confirmedTools": [
-        "jsPDF",
-        "React",
-        "Vite",
-        "Cloudinary",
-        "Express",
-        "Mongoose",
-        "Sharp",
-        "Zod",
-        "FastAPI",
-        "PyTorch",
-        "TorchVision",
-        "pandas",
-        "scikit-learn",
-        "matplotlib"
-      ],
-      "manifestsRead": [
-        "client/package.json",
-        "server/package.json",
-        "ml-service/requirements.txt"
-      ]
     },
     {
       "name": "careeros-ai",
